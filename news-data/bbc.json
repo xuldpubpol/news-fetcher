@@ -1,37 +1,57 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-11-29T04:38:48.408981+00:00",
-  "count": 34,
+  "fetched_at": "2026-11-29T14:45:19.611829+00:00",
+  "count": 25,
   "articles": [
     {
       "source": "bbc",
-      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 21:22:56 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 12:51:56 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
       "author": "",
-      "published": "Sun, 29 Nov 2026 04:12:53 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 13:38:36 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-      "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+      "title": "Man charged with 16-year-old girl's murder",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+      "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 22:03:14 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 13:23:00 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+      "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 12:45:33 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 14:30:58 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
@@ -40,38 +60,18 @@
       "full_text": "",
       "summary": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
       "author": "",
-      "published": "Sun, 29 Nov 2026 02:37:22 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 11:00:22 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-      "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "title": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 16:18:15 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Pupils to learn financial literacy and how to spot misinformation",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pupils.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 00:28:45 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Ministers consider new funding to support terror victims",
-      "link": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 00:00:29 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sat, 28 Nov 2026 23:14:55 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
@@ -81,7 +81,7 @@
       "summary": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
       "author": "",
       "published": "Sun, 29 Nov 2026 00:06:11 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
@@ -91,147 +91,127 @@
       "summary": "More people are using medical assistance dogs - but it's creating tensions",
       "author": "",
       "published": "Sun, 29 Nov 2026 00:42:38 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+      "title": "The return of the vol-au-vent: Britain's biggest Christmas food trends",
       "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
       "author": "",
       "published": "Sun, 29 Nov 2026 00:33:05 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "title": "Actor and comedian Rosie O'Donnell 'in shock' after Russell Brand guilty verdict",
+      "link": "https://www.bbc.co.uk/news/videos/c6vg2rjz7050o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+      "summary": "The actor and comedian Rosie O’Donnell has told the BBC that she was “in shock” when she heard the Russell Brand verdict.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 01:12:28 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 06:56:11 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "summary": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 23:14:55 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 08:04:28 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "The Papers: 'Harry meets King' and 'Plea to vax kids'",
-      "link": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o?at_medium=RSS&at_campaign=rss",
+      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Prince Harry makes \"secret visit alone\" to King Charles and a plea to vaccinate children lead Sunday's papers.",
+      "summary": "It comes after the watchdog said the incorrect cause of death was recorded for a patient who died during surgery.",
       "author": "",
-      "published": "Sun, 29 Nov 2026 00:27:20 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 13:11:09 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "November to end with heavy rain but drought continues into winter for many",
-      "link": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss",
+      "title": "England hold nerve to seal T20 series victory over Australia",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
+      "summary": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
       "author": "",
-      "published": "Sun, 29 Nov 2026 00:54:39 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 12:48:26 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 19:54:16 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 14:09:46 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man arrested on suspicion of murdering girl, 16",
-      "link": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+      "title": "More than 150,000 civil servants still chasing pensions a year after admin switch",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyj6ljk4y2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The girl was found at a property in east London on Friday afternoon after fears about her welfare.",
+      "summary": "Adele Dolby, from Bradford, is among thousands still waiting to receive their civil service pension.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 22:23:48 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 07:16:34 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "I can't picture myself getting married as a disabled woman",
-      "link": "https://www.bbc.co.uk/news/articles/crwy43ew9d27o?at_medium=RSS&at_campaign=rss",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Charlotte Rowe says a lack of representation left her feeling excluded from the wedding industry.",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
       "author": "",
-      "published": "Sun, 29 Nov 2026 01:43:13 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 10:50:34 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "More than 50 Labour MPs and peers call for new assisted dying legislation",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkgjze48p2o?at_medium=RSS&at_campaign=rss",
+      "title": "We've released our debut album - nearly 40 years after it was recorded",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyd2z20l2go?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The MPs and peers are calling for new assisted dying legislation within the next decade.",
+      "summary": "The Catburgers will finally perform songs from their album Galashiels in the town it was named after.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 19:33:02 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sat, 28 Nov 2026 09:31:53 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "title": "Binmen save man’s life after he accidentally cuts arm on tin",
+      "link": "https://www.bbc.co.uk/news/articles/cqwy4n4ykr7po?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "summary": "Jack Moxon was putting out his recycling when he cut his wrist, causing significant blood loss.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 18:01:05 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Thu, 26 Nov 2026 06:26:42 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "Jilted bride who went ahead with her wedding alone finally walks down the aisle",
-      "link": "https://www.bbc.co.uk/news/articles/cxp80yln85nyo?at_medium=RSS&at_campaign=rss",
+      "title": "Tory plan to sell off London's Victorian jails to raise £1.4bn",
+      "link": "https://www.bbc.co.uk/news/articles/c607417kgx81o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Guests burst into applause as Swansea bride Kayley Stead, jilted in 2022, finally says \"I do\".",
+      "summary": "The party says the move could fund the construction of modern purpose-built prisons elsewhere.",
       "author": "",
-      "published": "Wed, 25 Nov 2026 06:06:26 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Tue, 24 Nov 2026 14:02:03 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "Bellingham's backing of reporter praised after viral clip",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5d3078zro?at_medium=RSS&at_campaign=rss",
+      "title": "Why solo dining is a rising self-care trend",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "A clip of Jude Bellingham preventing someone from interrupting a reporter has gone viral.",
+      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
       "author": "",
-      "published": "Thu, 26 Nov 2026 06:25:29 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Robotic exoskeleton helps boy, 7, take first steps",
-      "link": "https://www.bbc.co.uk/news/articles/c6m2517m8804o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says.",
-      "author": "",
-      "published": "Fri, 27 Nov 2026 12:09:27 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Why I don't always tell potential employers I'm dyslexic",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests.",
-      "author": "",
-      "published": "Tue, 24 Nov 2026 00:00:47 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 14:37:52 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
@@ -241,107 +221,37 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 19:36:59 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Pochettino's Man Utd in crisis after Brentford battering",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 20:00:15 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
       "full_text": "After the opportunity to rate players has closed, the score displayed represents the average from all the submissions by BBC Sport users.",
-      "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
+      "summary": "How Everton and Liverpool's players rated in their Premier League match",
       "author": "",
-      "published": "Sat, 28 Nov 2026 17:04:43 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 13:53:50 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "Difficult to be positive after Brentford loss - Pochettino",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+      "title": "England hold nerve to seal T20 series victory",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
+      "summary": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 17:42:12 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 12:48:26 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     },
     {
       "source": "bbc",
-      "title": "England's inability to switch attack tracks exposed by savvy All Blacks",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
+      "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
+      "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 21:27:40 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Russell beats champion Antonelli to Qatar pole",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 19:17:57 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Pochettino's Man Utd in crisis after Brentford battering",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 20:00:15 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 20:00:12 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Ipswich and Villa extend winless runs with draw",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 20:00:03 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Igor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side, who lose their third Premier League game in a row.",
-      "author": "",
-      "published": "Fri, 27 Nov 2026 22:30:22 GMT",
-      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+      "published": "Sun, 29 Nov 2026 06:25:57 GMT",
+      "fetched_at": "2026-11-29T14:45:18.025484+00:00"
     }
   ]
 }
