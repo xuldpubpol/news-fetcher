@@ -1,7 +1,7 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-11-28T23:07:07.080075+00:00",
-  "count": 33,
+  "fetched_at": "2026-11-29T04:38:48.408981+00:00",
+  "count": 34,
   "articles": [
     {
       "source": "bbc",
@@ -11,17 +11,17 @@
       "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
       "author": "",
       "published": "Sat, 28 Nov 2026 21:22:56 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
-      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
       "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 21:06:28 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "published": "Sun, 29 Nov 2026 04:12:53 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -31,7 +31,17 @@
       "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
       "author": "",
       "published": "Sat, 28 Nov 2026 22:03:14 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+      "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 02:37:22 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -41,27 +51,57 @@
       "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
       "author": "",
       "published": "Sat, 28 Nov 2026 16:18:15 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "title": "Pupils to learn financial literacy and how to spot misinformation",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "summary": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pupils.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 18:01:05 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "published": "Sun, 29 Nov 2026 00:28:45 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "title": "Ministers consider new funding to support terror victims",
+      "link": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "summary": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 16:53:20 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "published": "Sun, 29 Nov 2026 00:00:29 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 00:06:11 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The backlash over 'fake' assistance dogs",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "More people are using medical assistance dogs - but it's creating tensions",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 00:42:38 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+      "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 00:33:05 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -71,47 +111,37 @@
       "summary": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
       "author": "",
       "published": "Sat, 28 Nov 2026 01:12:28 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 10:34:58 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "published": "Sat, 28 Nov 2026 23:14:55 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
-      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-      "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "title": "The Papers: 'Harry meets King' and 'Plea to vax kids'",
+      "link": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+      "summary": "Prince Harry makes \"secret visit alone\" to King Charles and a plea to vaccinate children lead Sunday's papers.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 16:18:58 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "published": "Sun, 29 Nov 2026 00:27:20 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
-      "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+      "title": "November to end with heavy rain but drought continues into winter for many",
+      "link": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
+      "summary": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 03:03:36 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The AI-powered race to get GTA 6 onto PC before Rockstar",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "With an official PC version potentially still months away, fans are getting impatient.",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 01:30:50 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "published": "Sun, 29 Nov 2026 00:54:39 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -121,7 +151,7 @@
       "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
       "author": "",
       "published": "Sat, 28 Nov 2026 19:54:16 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -131,17 +161,17 @@
       "summary": "The girl was found at a property in east London on Friday afternoon after fears about her welfare.",
       "author": "",
       "published": "Sat, 28 Nov 2026 22:23:48 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
-      "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
-      "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+      "title": "I can't picture myself getting married as a disabled woman",
+      "link": "https://www.bbc.co.uk/news/articles/crwy43ew9d27o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
+      "summary": "Charlotte Rowe says a lack of representation left her feeling excluded from the wedding industry.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 18:02:35 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "published": "Sun, 29 Nov 2026 01:43:13 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -151,37 +181,17 @@
       "summary": "The MPs and peers are calling for new assisted dying legislation within the next decade.",
       "author": "",
       "published": "Sat, 28 Nov 2026 19:33:02 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
-      "title": "Jury directions on rape myths should always be given, new guidance for England and Wales says",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vqe7w4yeo?at_medium=RSS&at_campaign=rss",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The update to the Crown Court Compendium aims to counter sexual offence myths and stereotypes in court.",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
       "author": "",
-      "published": "Sat, 28 Nov 2026 18:44:05 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Flu cases are rising - should you get a vaccine now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 01:03:11 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Channel 4 executive defends Huw Edwards documentary",
-      "link": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The broadcaster defends its decision to interview the disgraced ex-BBC newsreader in an upcoming documentary.",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 14:42:33 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "published": "Sat, 28 Nov 2026 18:01:05 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -191,7 +201,7 @@
       "summary": "Guests burst into applause as Swansea bride Kayley Stead, jilted in 2022, finally says \"I do\".",
       "author": "",
       "published": "Wed, 25 Nov 2026 06:06:26 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -201,7 +211,7 @@
       "summary": "A clip of Jude Bellingham preventing someone from interrupting a reporter has gone viral.",
       "author": "",
       "published": "Thu, 26 Nov 2026 06:25:29 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -211,7 +221,7 @@
       "summary": "Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says.",
       "author": "",
       "published": "Fri, 27 Nov 2026 12:09:27 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -221,7 +231,7 @@
       "summary": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests.",
       "author": "",
       "published": "Tue, 24 Nov 2026 00:00:47 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -231,17 +241,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Match of the Day",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00351f4?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Highlights from four Premier League matches, including Manchester United v Brentford.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 09:00:00 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -251,7 +251,7 @@
       "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
       "author": "",
       "published": "Sat, 28 Nov 2026 19:36:59 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -261,7 +261,7 @@
       "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
       "author": "",
       "published": "Sat, 28 Nov 2026 20:00:15 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -271,7 +271,7 @@
       "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
       "author": "",
       "published": "Sat, 28 Nov 2026 17:04:43 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -281,7 +281,7 @@
       "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
       "author": "",
       "published": "Sat, 28 Nov 2026 17:42:12 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -291,7 +291,17 @@
       "summary": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
       "author": "",
       "published": "Sat, 28 Nov 2026 21:27:40 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Russell beats champion Antonelli to Qatar pole",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+      "author": "",
+      "published": "Sat, 28 Nov 2026 19:17:57 GMT",
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -301,7 +311,7 @@
       "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
       "author": "",
       "published": "Sat, 28 Nov 2026 20:00:15 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -311,7 +321,7 @@
       "summary": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
       "author": "",
       "published": "Sat, 28 Nov 2026 20:00:12 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -321,7 +331,7 @@
       "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
       "author": "",
       "published": "Sat, 28 Nov 2026 20:00:03 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     },
     {
       "source": "bbc",
@@ -331,7 +341,7 @@
       "summary": "Igor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side, who lose their third Premier League game in a row.",
       "author": "",
       "published": "Fri, 27 Nov 2026 22:30:22 GMT",
-      "fetched_at": "2026-11-28T23:07:03.540377+00:00"
+      "fetched_at": "2026-11-29T04:38:41.309185+00:00"
     }
   ]
 }
