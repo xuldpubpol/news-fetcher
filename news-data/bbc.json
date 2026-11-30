@@ -1,17 +1,37 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-11-29T23:30:12.367658+00:00",
-  "count": 28,
+  "fetched_at": "2026-11-30T05:09:35.782904+00:00",
+  "count": 31,
   "articles": [
     {
       "source": "bbc",
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
       "author": "",
-      "published": "Sun, 29 Nov 2026 22:13:56 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
+      "published": "Mon, 30 Nov 2026 02:40:09 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 04:18:33 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 04:09:56 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
     },
     {
       "source": "bbc",
@@ -21,217 +41,17 @@
       "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
       "author": "",
       "published": "Sun, 29 Nov 2026 20:01:22 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man charged with 16-year-old girl's murder",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
       "author": "",
-      "published": "Sun, 29 Nov 2026 16:20:02 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 12:45:33 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 13:38:36 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Arsenal not at their best - but do they have realistic title rivals?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 20:30:23 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 21:00:57 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 21:25:49 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-      "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 15:50:48 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "New deadlines for landlords on serious social housing risks",
-      "link": "https://www.bbc.co.uk/news/articles/cw33gr3ln1r1o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Awaab's Law came into effect in England on 27 October 2025, following the toddler's death in 2020.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 22:31:48 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 17:36:28 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "France beat Springboks to win Nations Championship in all-time classic",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 19:20:51 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "author": "",
-      "published": "Sat, 28 Nov 2026 23:14:55 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The backlash over 'fake' assistance dogs",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "More people are using medical assistance dogs - but it's creating tensions",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 00:42:38 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The return of the vol-au-vent: Britain's biggest Christmas food trends",
-      "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 00:33:05 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-      "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 00:06:11 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 20:59:29 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 22:13:29 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 14:47:03 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "It said the incorrect cause of death was recorded for a patient who died during surgery.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 15:08:54 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Lego octopus believed to be from cargo spill 29 years ago found on beach",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgr7k8e82mo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Adam Bailey finds a \"rare\" Lego octopus from a cargo spill that happened in 1997.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 07:23:28 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Download now",
-      "link": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
-      "author": "",
-      "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Watch: Match of the Day",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 00:01:59 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
+      "published": "Sun, 29 Nov 2026 22:13:56 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
     },
     {
       "source": "bbc",
@@ -241,7 +61,197 @@
       "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
       "author": "",
       "published": "Sun, 29 Nov 2026 20:44:18 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "NHS blood test could help solve thousands of mystery cancer cases",
+      "link": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 00:10:40 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Samaritans boss rejects calls to halt closures despite row with volunteers",
+      "link": "https://www.bbc.co.uk/news/articles/cm93rdv2237vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The suicide prevention charity is set to close more than half of its 200 branches in the UK and Ireland.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 00:10:58 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+      "link": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 00:11:14 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 21:00:57 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 00:02:13 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 00:01:40 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 02:00:50 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The Papers: 'Disgraced and Deluded' and 'Five-year-olds will learn to spot AI bias'",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531z2e781o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A Channel 4 documentary about disgraced ex-BBC presenter Huw Edwards and a curriculum overhaul lead Monday's front pages.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 01:55:18 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "What's a tax code? And why you should check yours",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 00:01:31 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 23:19:35 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 20:59:29 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Man charged with 16-year-old girl's murder",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 16:20:02 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+      "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 12:45:33 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "New deadlines for landlords on serious social housing risks",
+      "link": "https://www.bbc.co.uk/news/articles/cw33gr3ln1r1o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Awaab's Law came into effect in England on 27 October 2025, following the toddler's death in 2020.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 22:31:48 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 21:25:49 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 22:13:29 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 14:47:03 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Download now",
+      "link": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "author": "",
+      "published": "Wed, 30 Apr 2025 14:04:28 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 20:44:18 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
     },
     {
       "source": "bbc",
@@ -251,7 +261,7 @@
       "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
       "author": "",
       "published": "Sun, 29 Nov 2026 20:30:23 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
     },
     {
       "source": "bbc",
@@ -261,7 +271,7 @@
       "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
       "author": "",
       "published": "Sun, 29 Nov 2026 20:00:10 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
     },
     {
       "source": "bbc",
@@ -271,7 +281,7 @@
       "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
       "author": "",
       "published": "Sun, 29 Nov 2026 21:39:57 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
     },
     {
       "source": "bbc",
@@ -281,7 +291,27 @@
       "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
       "author": "",
       "published": "Sun, 29 Nov 2026 19:20:51 GMT",
-      "fetched_at": "2026-11-29T23:30:10.642629+00:00"
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 23:16:23 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "author": "",
+      "published": "Sun, 29 Nov 2026 23:53:23 GMT",
+      "fetched_at": "2026-11-30T05:09:34.601899+00:00"
     }
   ]
 }
