@@ -1,8 +1,148 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-11-30T17:47:56.093037+00:00",
+  "fetched_at": "2026-12-01T08:07:37.707454+00:00",
   "count": 32,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Solicitor Craig Ward used forms the women say they never signed to try to control their money.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 06:00:15 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
+      "link": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 06:00:29 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Russell Brand accuser speaks out to criticise use of rape myths in court",
+      "link": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 22:09:54 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
+      "link": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Heavy rain is expected to bring flooding and travel disruption across the UK on Tuesday and Wednesday. An amber weather warning has been issued for parts of South Wales.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 00:13:15 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+      "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 07:19:57 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'Slopaganda' named Oxford word of the year 2026",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "It describes low quality propaganda produced using AI and distributed online, said Oxford University Press.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 22:02:59 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 07:46:15 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Fashion Awards 2026: Who won and what stars wore on the red carpet",
+      "link": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Some of the best looks from the 2026 Fashion Awards in London's Royal Albert Hall.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 07:11:28 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 07:59:30 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "US judge pauses Fort Hood attacker's planned execution",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 00:21:48 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Vital pancreatic cancer drug supplies improve after shortage",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 00:04:19 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Charting the rise of gaming chip maker Nvidia to an AI giant worth trillions",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 00:04:39 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 06:12:20 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "How Joshua went from troubled pupil to master student",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Anthony Joshua's former head teacher kept using a word in assemblies - 'stickability'. The boxer did not seem to be listening at the time, but it has become clear he was.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 06:13:20 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
     {
       "source": "bbc",
       "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
@@ -10,8 +150,38 @@
       "full_text": "",
       "summary": "The government is overhauling what is taught in England's schools and how it is assessed.",
       "author": "",
-      "published": "Mon, 30 Nov 2026 17:41:09 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Mon, 30 Nov 2026 18:02:15 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The Papers: 'Spelling tests axed in schools' and 'World at tipping point on AI'",
+      "link": "https://www.bbc.co.uk/news/articles/cw80839p1135o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Several papers lead on \"the most substantial curriculum reform in more than a decade\".",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 00:45:50 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 01:21:27 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "author": "",
+      "published": "Mon, 30 Nov 2026 22:03:24 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
@@ -21,237 +191,47 @@
       "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
       "author": "",
       "published": "Mon, 30 Nov 2026 15:46:43 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
-      "title": "Who are Spain's People's Party and what do they stand for?",
-      "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Rihanna speaks about 'terrifying' drive-by shooting at her home",
+      "link": "https://www.bbc.co.uk/news/videos/cmz6qneqwll9o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+      "summary": "The singer, who was speaking at an event in her home country of Barbados, discussed gun violence and raising her two black sons in America.",
       "author": "",
-      "published": "Mon, 30 Nov 2026 17:08:12 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Mon, 30 Nov 2026 19:47:25 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
-      "title": "Two men plead guilty to burglary at home of William and Catherine",
-      "link": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss",
+      "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "They admit taking cufflinks and a clock from Anmer Hall on the Sandringham Estate.",
+      "summary": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix.",
       "author": "",
-      "published": "Mon, 30 Nov 2026 17:46:27 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Mon, 30 Nov 2026 17:50:11 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
-      "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
+      "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
       "author": "",
-      "published": "Mon, 30 Nov 2026 14:36:25 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Tue, 01 Dec 2026 04:33:47 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
-      "title": "BBC Sound of 2027: Meet your new favourite artists",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
+      "title": "US issues rare warning over risks of doing business in China",
+      "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The annual list tips the musicians who could become household names in the next 12 months.",
+      "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
       "author": "",
-      "published": "Mon, 30 Nov 2026 09:29:47 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Man 'panicked' as unconscious wife stirred, drug rape husband tells jury",
-      "link": "https://www.bbc.co.uk/news/articles/cq772zzgyr46o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Nine men are on trial over their alleged roles in the abuse of a woman at her home in Stockport.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 15:28:38 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Army's Ajax armoured vehicle programme costs to rise to more than £8bn",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The latest review of the Army's Ajax armoured vehicle programme found serious failures in quality and safety.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 14:45:56 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
-      "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 17:16:09 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Ex-Labour adviser in alleged China spying scandal arrested for 'breaching Official Secrets Act'",
-      "link": "https://www.bbc.co.uk/news/articles/cm20q9v7q094o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Matthew Aplin was detained in March after being accused of assisting a foreign intelligence service.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 17:13:41 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Watch: Melania Trump unveils White House Christmas decorations",
-      "link": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "This year's display features patriotic themes, tributes to Gold Star families and references to America's 250th anniversary.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 16:39:28 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "I saved my grandchild from dying at scandal-hit maternity unit, midwife says",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Eight current and former staff have also spoken out, with one warning women and babies are 'still at risk'.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 06:02:51 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Spain's likely new leader looks to his right as coalition looms",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 15:36:37 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
-      "author": "",
-      "published": "Sun, 29 Nov 2026 20:01:22 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Should I fix my energy bill? Four things to consider as prices soar",
-      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 10:13:20 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "I've been in pain for years, but dentists won't touch my Turkey teeth",
-      "link": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 00:00:38 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-      "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 05:46:03 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 09:12:54 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Cold, snow and ice more likely according to Met Office winter forecast",
-      "link": "https://www.bbc.co.uk/weather/articles/cqlyklljpxgvo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "There is a 40% chance that the winter will be colder and drier than normal.  Ben Rich and Sarah Keith-Lucas unpack the latest seasonal forecast.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 11:57:58 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 15:11:54 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 17:12:42 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 14:28:39 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 15:42:06 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 10:37:42 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-      "author": "",
-      "published": "Mon, 30 Nov 2026 12:15:33 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Tue, 01 Dec 2026 01:55:03 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
@@ -261,7 +241,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
@@ -271,37 +251,47 @@
       "summary": "Acquired for the BBC, the princess’s deeply personal film explores life beyond diagnosis.",
       "author": "",
       "published": "Sun, 29 Nov 2026 12:00:00 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+      "title": "After yet more VAR controversy - is a challenge system the answer?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Manchester City write to the Premier League referees' body to complain about five incidents during Sunday's draw with Arsenal.",
+      "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
       "author": "",
-      "published": "Mon, 30 Nov 2026 17:47:12 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Tue, 01 Dec 2026 06:47:55 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
-      "title": "Why Chelsea are backing Alonso despite another difficult run",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
+      "title": "How Joshua went from troubled pupil to master student",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Xabi Alonso's start at Chelsea has drawn comparisons to predecessor Liam Rosenior, but despite some concerns over performances and tactics, the club's hierarchy remain firmly behind their manager.",
+      "summary": "Anthony Joshua's former head teacher kept using a word in assemblies - 'stickability'. The boxer did not seem to be listening at the time, but it has become clear he was.",
       "author": "",
-      "published": "Mon, 30 Nov 2026 16:33:34 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Tue, 01 Dec 2026 06:13:20 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
-      "title": "Littler draws Kist in World Championships first round",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cjqlq9kw1ydwo?at_medium=RSS&at_campaign=rss",
+      "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Luke Littler will again begin the defence of his World Championship crown against Dutchman Christian Kist.",
+      "summary": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
       "author": "",
-      "published": "Mon, 30 Nov 2026 17:09:01 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Mon, 30 Nov 2026 18:28:53 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Tactics or gamesmanship - the debate on snooker's pace of play",
+      "link": "https://www.bbc.co.uk/sport/snooker/articles/c60evxdnry3xo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The perceived issue of slow play has returned to the fore at the UK Championship - is it a problem and what can be done about it?",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 07:26:05 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
@@ -311,17 +301,27 @@
       "summary": "Throughout the autumn there were some incredible individual performances, and using the Opta Index we can identify which players really shone.",
       "author": "",
       "published": "Mon, 30 Nov 2026 17:37:03 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     },
     {
       "source": "bbc",
-      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+      "title": "Rew debut start of something special - Banton",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c98r70zr38xno?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+      "summary": "Stand-in England captain Tom Banton predicts \"the start of something special\" when Thomas Rew makes his international debut against Australia on Wednesday.",
       "author": "",
-      "published": "Mon, 30 Nov 2026 06:28:29 GMT",
-      "fetched_at": "2026-11-30T17:47:51.543985+00:00"
+      "published": "Tue, 01 Dec 2026 07:54:29 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix.",
+      "author": "",
+      "published": "Tue, 01 Dec 2026 07:35:39 GMT",
+      "fetched_at": "2026-12-01T08:07:35.885174+00:00"
     }
   ]
 }
