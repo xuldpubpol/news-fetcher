@@ -1,8 +1,18 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-06T14:53:02.137534+00:00",
-  "count": 25,
+  "fetched_at": "2026-12-06T23:44:42.163382+00:00",
+  "count": 33,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 18:46:09 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
     {
       "source": "bbc",
       "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
@@ -10,8 +20,8 @@
       "full_text": "",
       "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
       "author": "",
-      "published": "Sun, 06 Dec 2026 13:17:16 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "published": "Sun, 06 Dec 2026 15:00:43 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -21,7 +31,7 @@
       "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
       "author": "",
       "published": "Sun, 06 Dec 2026 14:43:37 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -31,7 +41,7 @@
       "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
       "author": "",
       "published": "Sun, 06 Dec 2026 14:06:13 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -41,7 +51,37 @@
       "summary": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
       "author": "",
       "published": "Sun, 06 Dec 2026 13:48:30 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 16:45:33 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+      "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 21:45:56 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 17:18:09 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -51,7 +91,27 @@
       "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
       "author": "",
       "published": "Sun, 06 Dec 2026 13:04:25 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Body of missing child found in pond, say police",
+      "link": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The child's death is being treated as unexplained but not suspicious, says Surrey Police.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 20:36:16 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Gambian president wins third term in tight election",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 18:53:33 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -61,17 +121,7 @@
       "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
       "author": "",
       "published": "Sun, 06 Dec 2026 00:28:18 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
-      "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
-      "author": "",
-      "published": "Sun, 06 Dec 2026 00:19:34 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -81,7 +131,17 @@
       "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
       "author": "",
       "published": "Sun, 06 Dec 2026 10:17:43 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
+      "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 00:19:34 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -91,7 +151,7 @@
       "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
       "author": "",
       "published": "Sun, 06 Dec 2026 01:04:36 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -101,17 +161,7 @@
       "summary": "Choosing the word of the year is \"something you’re always thinking about\", says an editor from Oxford English Dictionary.",
       "author": "",
       "published": "Sun, 06 Dec 2026 00:01:16 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.",
-      "author": "",
-      "published": "Sun, 06 Dec 2026 06:08:17 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -121,17 +171,17 @@
       "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
       "author": "",
       "published": "Sun, 06 Dec 2026 12:58:27 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
       "author": "",
-      "published": "Sun, 06 Dec 2026 12:50:20 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "published": "Sun, 06 Dec 2026 16:45:42 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -141,67 +191,47 @@
       "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
       "author": "",
       "published": "Sun, 06 Dec 2026 11:04:08 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
       "author": "",
-      "published": "Sun, 06 Dec 2026 12:09:52 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "published": "Sun, 06 Dec 2026 12:17:02 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man Utd co-chair Glazer says he doesn't blame fans for frustration after protests",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
       "author": "",
-      "published": "Sun, 06 Dec 2026 11:59:19 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "published": "Sun, 06 Dec 2026 17:18:08 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
-      "title": "The Christmas couple spreading joy to others as they remember their own loss",
-      "link": "https://www.bbc.co.uk/news/articles/cqp837k2n85xo?at_medium=RSS&at_campaign=rss",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "A semi-detached home in Bradford is a local landmark for children excited for the big day.",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
       "author": "",
-      "published": "Sat, 05 Dec 2026 07:20:30 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "published": "Sun, 06 Dec 2026 18:02:44 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
-      "title": "Your go-to hangover food could be making you feel worse - four swaps to try instead",
-      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
       "author": "",
-      "published": "Fri, 04 Dec 2026 14:15:13 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Watch: World's largest wildlife crossing opens in California",
-      "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
-      "author": "",
-      "published": "Thu, 03 Dec 2026 20:03:29 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
-      "author": "",
-      "published": "Wed, 02 Dec 2026 08:23:26 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "published": "Sun, 06 Dec 2026 14:08:35 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -211,7 +241,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -221,7 +251,7 @@
       "summary": "The BBC investigates a water company which left tens of thousands of homes without supply.",
       "author": "",
       "published": "Fri, 04 Dec 2026 06:00:00 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
@@ -231,27 +261,77 @@
       "summary": "A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winning epic",
       "author": "",
       "published": "Fri, 27 Nov 2026 23:27:48 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
-      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
       "author": "",
-      "published": "Sun, 06 Dec 2026 06:23:39 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "published": "Sun, 06 Dec 2026 18:46:09 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     },
     {
       "source": "bbc",
-      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
       "author": "",
-      "published": "Sun, 06 Dec 2026 11:59:19 GMT",
-      "fetched_at": "2026-12-06T14:53:00.635445+00:00"
+      "published": "Sun, 06 Dec 2026 23:27:20 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Trump defeats Wu to claim third UK title",
+      "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply ignored it.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 16:27:23 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 21:31:26 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 18:56:29 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 19:27:42 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "author": "",
+      "published": "Sun, 06 Dec 2026 22:06:07 GMT",
+      "fetched_at": "2026-12-06T23:44:34.260844+00:00"
     }
   ]
 }
