@@ -1,137 +1,167 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-08T05:54:17.848690+00:00",
-  "count": 35,
+  "fetched_at": "2026-12-08T17:27:17.328513+00:00",
+  "count": 34,
   "articles": [
     {
       "source": "bbc",
-      "title": "Watch: What we know about UK's under-16s social media ban",
-      "link": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+      "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.",
+      "summary": "Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 22:27:46 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 13:03:14 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Girl awarded George Cross for heroism during Southport attack",
-      "link": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+      "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The girl will become only the second child to be awarded the UK's highest civilian bravery award.",
+      "summary": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 00:56:17 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 17:07:04 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Has Burnham's pledge to end homelessness by Christmas hit a rough patch?",
-      "link": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 01:23:26 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:51:37 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "author": "",
-      "published": "Mon, 07 Dec 2026 22:59:23 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "author": "",
-      "published": "Mon, 07 Dec 2026 21:42:06 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
-      "link": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the \"black carpet\".",
-      "author": "",
-      "published": "Mon, 07 Dec 2026 23:30:17 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "I'm A Celebrity 2026 winner crowned in series final",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
-      "author": "",
-      "published": "Mon, 07 Dec 2026 22:47:03 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 03:23:34 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Allow scientists to experiment on more advanced embryos, says major report",
-      "link": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 00:28:25 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Germany facing watershed as far-right AfD nears real power for first time",
+      "title": "Far right takes power in German state for first time since World War Two",
       "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 00:18:36 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:56:50 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+      "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 02:05:35 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:34:44 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "title": "Neglect arrests after child's body found in pond",
+      "link": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 17:04:59 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 16:55:13 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 17:25:56 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Household levy being considered for BBC funding, minister confirms",
+      "link": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 16:29:45 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
+      "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 15:46:32 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Lauren Laverne to step down as Desert Island Discs host",
+      "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "After eight years as presenter, she is due to host her last edition on 20 December.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 15:40:01 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 15:16:32 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 16:11:05 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "How will the under-16s social media ban work?",
       "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 22:30:14 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 09:59:39 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Selena Gomez on her hot British summer of 2026",
-      "link": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 01:05:23 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 17:18:43 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Is Burnham on track to meet his rough sleeping pledge by Christmas?",
+      "link": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 06:30:34 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
@@ -140,218 +170,178 @@
       "full_text": "",
       "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 00:00:20 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 08:53:27 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "The unexpected and surprising details in the 958-page Man City document",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+      "title": "A conversion practices ban is long awaited - why is there debate over what it should cover?",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+      "summary": "If a ban on conversion practices becomes law, those guilty could face up to five years in jail.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 18:37:10 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 12:52:52 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Many front pages focus on the incoming social media ban for under-16s.",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 04:48:22 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 15:59:24 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Israel is on the verge of a new government. What next?",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+      "title": "'Knock louder, wait longer': Parcel delivery firms may face stricter rules",
+      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 19:41:02 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 13:37:16 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "title": "Boy, 14, found guilty of murdering teenager stabbed multiple times",
+      "link": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "summary": "The body of Lilly Jones was found in Duffryn Park two days after she was reported missing.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 20:04:54 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 15:33:59 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Banksy tribute to Michael Caine appears in London",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+      "title": "TRNSMT organisers axe Scotland's biggest music festival",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.",
+      "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 18:02:07 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:40:12 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
-      "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+      "title": "Ofsted school inspections to be changed after union criticism",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "It marks the Ukrainian president's first official audience with the Prince of Wales.",
+      "summary": "Education unions said they had no confidence in the system introduced in 2025.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 17:46:32 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 13:20:37 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
+      "title": "Men plead guilty to arson over mosque fire",
+      "link": "https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.",
+      "summary": "Jack Slowey and Ricky Ryder plead guilty to setting fire to Peacehaven mosque in October 2025.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 23:15:11 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:48:19 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "title": "Michael Jackson's Thriller jacket sells for $13.3m at auction",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "summary": "The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 17:08:23 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Feeling gloomy? Parts of the UK have gone a week without sunshine",
-      "link": "https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The start of December has left many parts of the UK with very little recorded sunshine, if any at all.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 01:32:27 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Australia police arrest accountant accused of spying for China",
-      "link": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "He is accused of hiring a private investigator to compile information about a Hong Kong activist.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 05:53:01 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "More than 10,000 homes built on flood-risk land this year",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 01:30:12 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 11:18:08 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
       "title": "Download now",
-      "link": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Water Pressure: When the Taps Run Dry",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m003529j?at_mid=zoAyG06Y2n&at_campaign=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m003529j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_bbc_team=BBC&at_creation=News",
+      "title": "A donkey kick turns Christmas upside down",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0033t3j?at_mid=ISUOrOFTYU&at_campaign=Nativity_3_Dude_Wheres_My_Donkey&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033t3j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Nativity_3_Dude_Wheres_My_Donkey&at_bbc_team=BBC",
       "full_text": "",
-      "summary": "The BBC investigates a water company which left tens of thousands of homes without supply.",
+      "summary": "A school inspector's plans go awry when he is kicked in the head by a donkey and loses his memory",
       "author": "",
-      "published": "Fri, 04 Dec 2026 06:00:00 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Sun, 01 Nov 2026 06:00:00 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "How did poison get into the drinks that killed a couple in Vietnam?",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC",
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.",
+      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
       "author": "",
-      "published": "Sat, 05 Dec 2026 06:00:00 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:11:05 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "The unexpected and surprising details in the 958-page Man City document",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+      "title": "Pochettino's attacking tactics need time but early signs impressive",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+      "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
       "author": "",
-      "published": "Mon, 07 Dec 2026 18:37:10 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 06:50:32 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Pochettino criticises Premier League over Yoro injury",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+      "title": "Fury wary of flu but predicts 'early night' against Joshua",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+      "summary": "Tyson Fury says he will need just one round to work out how to approach his fight with Anthony Joshua and is expecting an \"early night\" against his British heavyweight rival.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 15:56:57 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 10:52:05 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "VAR dominates narrative in cup final dress rehearsal",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+      "title": "Ethiopian athlete Gesese killed and body hidden under bed",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 23:37:34 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:42:33 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Former England captain Knight retires from cricket",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
+      "title": "Australia's civil war rumbles on - could they really get booed?",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
+      "summary": "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 22:09:33 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 11:25:25 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "A punch machine and overnight trains - Fury-Joshua talking points",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss",
+      "title": "Athletes should not be punished if their country is at war - Coventry",
+      "link": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.",
+      "summary": "International Olympic Committee president Kirsty Coventry says \"athletes should not be punished\" with bans even if their countries are at war.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 08:07:12 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:58:49 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     },
     {
       "source": "bbc",
-      "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
+      "title": "Man Utd fan group rules out protest before Leipzig game",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
+      "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
       "author": "",
-      "published": "Mon, 07 Dec 2026 13:57:30 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
-      "link": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.",
-      "author": "",
-      "published": "Mon, 07 Dec 2026 20:18:42 GMT",
-      "fetched_at": "2026-12-08T05:54:12.378671+00:00"
+      "published": "Tue, 08 Dec 2026 16:59:05 GMT",
+      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
     }
   ]
 }
