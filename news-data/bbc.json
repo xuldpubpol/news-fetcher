@@ -1,8 +1,138 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-08T17:27:17.328513+00:00",
+  "fetched_at": "2026-12-09T03:02:08.227111+00:00",
   "count": 34,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 02:56:05 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 01:21:51 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 23:21:10 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Councils say local government shake-up has cost millions and delayed decisions",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 01:18:02 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "link": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 22:09:55 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+      "link": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 22:15:19 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Burnham's Man City disclosures held up by fears of missing meetings",
+      "link": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Concerns that some of the PM's dealings with the club were still missing has delayed publication.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 23:49:11 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "More universities at risk of going bust, report says",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 01:14:35 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "AI revision adverts aimed at students banned after making misleading claims",
+      "link": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 01:11:36 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Woman dies after brick thrown at bus on Teesside",
+      "link": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The 69-year-old was struck as the vehicle went by on Saturday night, police say.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 22:04:10 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Betting on the Senate is a gamble nonetheless, one that offers a window into her political calculations.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 20:07:00 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
     {
       "source": "bbc",
       "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
@@ -10,8 +140,58 @@
       "full_text": "",
       "summary": "Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 13:03:14 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "published": "Tue, 08 Dec 2026 19:53:16 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 00:00:11 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'It took over my brain': The hidden impact of neighbour noise",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "More than 340 people are prosecuted for noise offences in last five years, an investigation finds.",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 02:08:18 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
+      "link": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Several front pages discuss BBC funding and many have pictures of Dame Helen Mirren being honoured.",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 01:10:04 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The boy accused of stomping on the victim's neck could walk free long before his co-accused.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 23:30:37 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "No protests, but no win - Man Utd continue with baby steps",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 23:51:39 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
@@ -20,38 +200,48 @@
       "full_text": "",
       "summary": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 17:07:04 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "published": "Tue, 08 Dec 2026 17:39:40 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "title": "Prince William serves beers at Christmas market in Birmingham",
+      "link": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "summary": "The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 16:51:37 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "published": "Tue, 08 Dec 2026 20:21:34 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 16:56:50 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "published": "Wed, 09 Dec 2026 01:52:49 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
-      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-      "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+      "title": "MPs approve initial £3bn to begin revamp of Parliament",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
+      "summary": "A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 16:34:44 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "published": "Tue, 08 Dec 2026 20:35:24 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 19:15:56 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
@@ -60,88 +250,8 @@
       "full_text": "",
       "summary": "A man and a woman are arrested on suspicion of neglect after a child's body was found in Guildford.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 17:04:59 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 16:55:13 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 17:25:56 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Household levy being considered for BBC funding, minister confirms",
-      "link": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 16:29:45 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
-      "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 15:46:32 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Lauren Laverne to step down as Desert Island Discs host",
-      "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "After eight years as presenter, she is due to host her last edition on 20 December.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 15:40:01 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 15:16:32 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Manchester City say their defence is irrefutable - this is their argument",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 16:11:05 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "How will the under-16s social media ban work?",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 09:59:39 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "published": "Tue, 08 Dec 2026 18:15:31 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
@@ -151,107 +261,7 @@
       "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
       "author": "",
       "published": "Tue, 08 Dec 2026 17:18:43 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Is Burnham on track to meet his rough sleeping pledge by Christmas?",
-      "link": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 06:30:34 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 08:53:27 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "A conversion practices ban is long awaited - why is there debate over what it should cover?",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "If a ban on conversion practices becomes law, those guilty could face up to five years in jail.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 12:52:52 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 15:59:24 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'Knock louder, wait longer': Parcel delivery firms may face stricter rules",
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 13:37:16 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Boy, 14, found guilty of murdering teenager stabbed multiple times",
-      "link": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The body of Lilly Jones was found in Duffryn Park two days after she was reported missing.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 15:33:59 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "TRNSMT organisers axe Scotland's biggest music festival",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 16:40:12 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Ofsted school inspections to be changed after union criticism",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Education unions said they had no confidence in the system introduced in 2025.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 13:20:37 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Men plead guilty to arson over mosque fire",
-      "link": "https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Jack Slowey and Ricky Ryder plead guilty to setting fire to Peacehaven mosque in October 2025.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 16:48:19 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Michael Jackson's Thriller jacket sells for $13.3m at auction",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 11:18:08 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
@@ -261,7 +271,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
@@ -271,7 +281,37 @@
       "summary": "A school inspector's plans go awry when he is kicked in the head by a donkey and loses his memory",
       "author": "",
       "published": "Sun, 01 Nov 2026 06:00:00 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "No protests, but no win - Man Utd continue with baby steps",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 23:51:39 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 00:07:34 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Klitschko predicts victory for 'powerhouse' Joshua",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-anticipated fight in Cardiff on Friday.",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 18:20:50 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
@@ -281,27 +321,7 @@
       "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
       "author": "",
       "published": "Tue, 08 Dec 2026 16:11:05 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Pochettino's attacking tactics need time but early signs impressive",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 06:50:32 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Fury wary of flu but predicts 'early night' against Joshua",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Tyson Fury says he will need just one round to work out how to approach his fight with Anthony Joshua and is expecting an \"early night\" against his British heavyweight rival.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 10:52:05 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
@@ -311,37 +331,17 @@
       "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
       "author": "",
       "published": "Tue, 08 Dec 2026 16:42:33 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     },
     {
       "source": "bbc",
-      "title": "Australia's civil war rumbles on - could they really get booed?",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
+      "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
+      "summary": "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
       "author": "",
-      "published": "Tue, 08 Dec 2026 11:25:25 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Athletes should not be punished if their country is at war - Coventry",
-      "link": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "International Olympic Committee president Kirsty Coventry says \"athletes should not be punished\" with bans even if their countries are at war.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 16:58:49 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-      "author": "",
-      "published": "Tue, 08 Dec 2026 16:59:05 GMT",
-      "fetched_at": "2026-12-08T17:27:11.793137+00:00"
+      "published": "Tue, 08 Dec 2026 20:53:55 GMT",
+      "fetched_at": "2026-12-09T03:02:06.911851+00:00"
     }
   ]
 }
