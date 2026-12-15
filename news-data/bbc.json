@@ -1,247 +1,257 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-14T23:54:45.260267+00:00",
+  "fetched_at": "2026-12-15T17:39:31.717149+00:00",
   "count": 34,
   "articles": [
     {
       "source": "bbc",
-      "title": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss",
+      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.",
+      "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 18:03:33 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 17:11:29 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 16:46:39 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 17:31:51 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+      "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 10:02:22 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 17:38:11 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 12:51:18 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Clare Balding named as new Desert Island Discs presenter",
+      "link": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 13:04:13 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 13:07:23 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 17:00:53 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Grooming gang victim 'prosecuted rather than protected', inquiry hears",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A grooming gang victim says she was \"raped more times than she can count\"",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 17:24:07 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 17:02:38 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The teen sprinter whose unusual running style went viral",
+      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 06:32:28 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+      "author": "",
+      "published": "Tue, 15 Dec 2026 14:30:22 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
       "title": "A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter",
       "link": "https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.",
+      "summary": "BBC Newsnight organised for the two survivors of abuse to meet and talk in Paris.",
       "author": "",
       "published": "Mon, 14 Dec 2026 18:00:56 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "title": "Glastonbury headliners already announced but 'some huge surprises' still to come",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "summary": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 19:35:45 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 00:44:10 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "title": "Beijing to Balmoral: Is UK entering a new era with China?",
+      "link": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+      "summary": "Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 19:37:42 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 06:10:48 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
-      "link": "https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&at_campaign=rss",
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The TV presenter passed away on 10 December at the age of 67, after a career spanning decades",
+      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 18:53:26 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 15:14:24 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Two men guilty of killing teenage girl in row over boy",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss",
+      "title": "The women helping each other to beat addiction",
+      "link": "https://www.bbc.co.uk/news/articles/c3qj5p9kq9wwo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.",
+      "summary": "Women recovering from addiction tell the BBC female-only housing and support can help prevent relapse.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 17:36:59 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 06:04:33 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "title": "Europe votes to develop independent astronaut programme",
+      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 17:52:09 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 16:49:01 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "'No squeamishness' in grooming gangs inquiry, says chairwoman",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+      "title": "Mother and children's arson deaths probably preventable, says coroner",
+      "link": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing.",
+      "summary": "Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 16:37:46 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 17:27:34 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "UK electric vehicle sales target to be cut by government",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "title": "Patient had three brain surgeries after terminal cancer misdiagnosis",
+      "link": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "summary": "A second consultant later told Sine Stirling she had a benign lump in her head and was not dying.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 22:02:39 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 15:10:15 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 23:27:58 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 11:00:17 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "title": "Nurses and midwives warned against snooping on patient records",
+      "link": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "summary": "Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 16:23:19 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 11:00:43 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "title": "Man found guilty of murdering friend whose body was found in freezer",
+      "link": "https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "summary": "George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 15:57:56 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 13:13:52 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "title": "Line of Duty's upcoming seventh series will be its last",
+      "link": "https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "summary": "The final series will see the squad assigned to their most sensitive case so far, the BBC says.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 00:01:45 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-      "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 17:55:28 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-      "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 01:09:17 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The Papers: 'Burnham challenges Putin' and 'New war plan'",
-      "link": "https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Confrontations at the G20 and UK \"prepares new war plans\" are Tuesday's top stories.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 23:23:56 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "How Man Utd defence has got worse - and a dilemma for January",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 13:07:01 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Scores killed as earthquake strikes mountainous Chinese region",
-      "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 09:19:52 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 16:03:02 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Transport minister defends using Welsh government car 100 times in six months",
-      "link": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Plaid Cymru's Mark Hooper previously described private car use as \"a massive problem\".",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 19:04:13 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 12:31:22 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
-      "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15,  will face the charges in a family court for the fatal attack.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 22:25:15 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
-      "link": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 16:49:10 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Thousands dress up as Santa for annual Mexico City race",
-      "link": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 19:31:20 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 15:47:07 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
@@ -251,97 +261,87 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Deadly Drinks: Who Killed Greta & Arno?",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_bbc_team=BBC&at_creation=News",
+      "title": "How did poison get into the drinks that killed a couple in Vietnam?",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC&at_creation=News",
       "full_text": "",
       "summary": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.",
       "author": "",
       "published": "Sat, 05 Dec 2026 06:00:00 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "A Richard Curtis rom-com played out in the animal kingdom",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0033h1s?at_mid=Sl7OrcAAEa&at_campaign=Love_Naturally&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033h1s&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Love_Naturally&at_bbc_team=BBC",
+      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Richard Curtis brings the romcom to the natural world.",
+      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
       "author": "",
-      "published": "Fri, 27 Nov 2026 06:00:00 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 14:48:37 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 23:10:23 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 12:55:52 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+      "title": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+      "summary": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 23:43:46 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 12:06:46 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Hull punish Spurs' early errors to extend unbeaten run",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+      "title": "Fan favourite Hood books place in second round",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+      "summary": "Justin Hood starts his second PDC World Championship campaign with a comfortable 3-1 win over Sweden's Daniel Larsson.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 22:32:57 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 17:14:45 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Fury does not need to fight anymore - Warren",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss",
+      "title": "Fury-Joshua watched by 21m - fewer than Paul-Joshua fight",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.",
+      "summary": "Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 19:03:29 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 13:19:41 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Former winners Smith and Cross progress to second round",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po?at_medium=RSS&at_campaign=rss",
+      "title": "The teen sprinter whose unusual style went viral",
+      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Former champions Michael Smith and Rob Cross progress to the second round of the PDC World Championship with comfortable victories.",
+      "summary": "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 23:16:29 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 06:32:28 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     },
     {
       "source": "bbc",
-      "title": "Lack of response to Tarling death unbearable, says father",
-      "link": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&at_campaign=rss",
+      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an \"unbearable\" lack of subsequent action from the sport's world governing body.",
+      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 21:12:15 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 23:05:20 GMT",
-      "fetched_at": "2026-12-14T23:54:33.750659+00:00"
+      "published": "Tue, 15 Dec 2026 16:58:53 GMT",
+      "fetched_at": "2026-12-15T17:39:26.256935+00:00"
     }
   ]
 }
