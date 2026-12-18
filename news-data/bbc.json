@@ -1,17 +1,37 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-18T11:46:26.358081+00:00",
-  "count": 32,
+  "fetched_at": "2026-12-18T17:06:25.770219+00:00",
+  "count": 34,
   "articles": [
     {
       "source": "bbc",
-      "title": "Palace statement was 'reasonable', Burnham says",
-      "link": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+      "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+      "summary": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
       "author": "",
-      "published": "Fri, 18 Dec 2026 08:37:28 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+      "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 16:36:56 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+      "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 16:29:25 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
@@ -20,8 +40,8 @@
       "full_text": "",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "author": "",
-      "published": "Fri, 18 Dec 2026 10:44:25 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 16:43:38 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
@@ -31,77 +51,57 @@
       "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
       "author": "",
       "published": "Fri, 18 Dec 2026 02:38:57 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+      "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 12:28:24 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 10:55:10 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 15:16:26 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 10:22:03 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 00:01:55 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "author": "",
       "published": "Fri, 18 Dec 2026 10:28:56 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 07:48:21 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 12:49:23 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "How one AI tool is supercharging hacking",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 00:32:48 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Drivers risking lives for online views at illegal street races and car meets, police warn",
-      "link": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Car meets where people take huge risks can have lethal consequences. The police say they must be stopped.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 06:04:01 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 14:21:37 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
@@ -111,17 +111,17 @@
       "summary": "Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.",
       "author": "",
       "published": "Fri, 18 Dec 2026 11:35:17 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
-      "link": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 18:27:05 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 00:01:55 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
@@ -131,7 +131,27 @@
       "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
       "author": "",
       "published": "Fri, 18 Dec 2026 00:34:48 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
+      "link": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "author": "",
+      "published": "Thu, 17 Dec 2026 18:27:05 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The 999 calls police say they shouldn't be answering",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 05:58:59 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
@@ -141,87 +161,87 @@
       "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
       "author": "",
       "published": "Fri, 18 Dec 2026 00:42:47 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss",
+      "title": "How one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 05:58:59 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 16:25:48 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 06:03:26 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 10:22:03 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Jade's Law to strip killers' parental rights from behind bars",
-      "link": "https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss",
+      "title": "Boy detained for 15 years for school murder attempt",
+      "link": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.",
+      "summary": "The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 11:00:29 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 16:09:11 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "US politicians pressure PM on details of a potential united Ireland vote",
-      "link": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss",
+      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+      "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Congress members say the question of a border poll is \"here to stay\" - but the UK rejects the calls.",
+      "summary": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 11:25:09 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 15:46:31 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Chloe Mitchell's killer was among NI's most dangerous sex offenders",
-      "link": "https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&at_campaign=rss",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Brandon Rainey, who was found guilty of murder on Thursday, had a history of violent sexual offending.",
+      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 10:59:25 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 14:43:54 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "title": "Superb England take charge of first Test in SA",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 07:06:04 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 15:48:04 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Kanye West settles lawsuit over house music sample on Donda 2",
-      "link": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
       "author": "",
-      "published": "Fri, 18 Dec 2026 11:17:04 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 14:00:56 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "title": "'Cult' priest who abused congregation members jailed",
+      "link": "https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "summary": "Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 03:13:59 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 13:55:05 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
@@ -231,47 +251,77 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Flood Ready: Are We Prepared?",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035y8g?at_mid=T9sTMMg6eG&at_campaign=Flood_Ready_Are_We_Prepared_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035y8g&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Flood_Ready_Are_We_Prepared_news_rail&at_bbc_team=BBC&at_creation=News",
+      "title": "A heartwarming tale of friendship, kindness and courage",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m001gn7t?at_mid=vucThtNA0B&at_campaign=The_Boy_the_Mole_the_Fox_and_the_Horse&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001gn7t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Boy_the_Mole_the_Fox_and_the_Horse&at_bbc_team=BBC",
       "full_text": "",
-      "summary": "England's flood future: the communities adapting to increasingly extreme weather.",
+      "summary": "The story of the unlikely friendship of four characters who go on a journey together.",
       "author": "",
-      "published": "Mon, 14 Dec 2026 23:10:33 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Sun, 24 Dec 2023 17:00:00 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "A fairy-tale comedy about a troll, a ghost and a witch",
-      "link": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+      "title": "Paul Mescal fights for survival in Ridley Scott’s epic sequel",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC",
       "full_text": "",
-      "summary": "They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right",
+      "summary": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
       "author": "",
-      "published": "Fri, 25 Dec 2026 15:36:00 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 11 Dec 2026 23:18:20 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Celebrating Chris Rea and his greatest hits",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035mky?at_mid=oPm8nUeBBY&at_campaign=Chris_Rea_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035mky&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Chris_Rea_at_the_BBC&at_bbc_team=BBC",
+      "title": "Superb England take charge of first Test in SA",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "A celebration of the songs of Chris Rea with a deep dive into the archives.",
+      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
       "author": "",
-      "published": "Sat, 12 Dec 2026 21:24:59 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 15:48:04 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man Utd boss Pochettino happy with Rashford talks",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+      "title": "Why Arsenal spent £850k to make Cushing manager",
+      "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "summary": "Arsenal Women appoint Nick Cushing as their new manager after buying out his contract at Denver Summit for £850,000.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 11:37:55 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "published": "Fri, 18 Dec 2026 17:00:07 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Football regulator opens investigation into Hull City",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 16:40:25 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Debutant Coates, 20, beats two-time winner Wright",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 16:31:59 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The vulnerability of Liverpool's new cult hero",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 09:15:33 GMT",
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
@@ -281,37 +331,7 @@
       "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
       "author": "",
       "published": "Fri, 18 Dec 2026 10:23:24 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 09:15:33 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Brazil striker Endrick wants to leave Real Madrid",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 08:02:40 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Rapper's locker room visit regrettable -  Sharks",
-      "link": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The San Jose Sharks say it is \"regrettable\" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 10:53:31 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     },
     {
       "source": "bbc",
@@ -321,7 +341,7 @@
       "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
       "author": "",
       "published": "Fri, 18 Dec 2026 08:13:49 GMT",
-      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
+      "fetched_at": "2026-12-18T17:06:11.990845+00:00"
     }
   ]
 }
