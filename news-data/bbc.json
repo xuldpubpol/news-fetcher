@@ -1,67 +1,57 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-18T03:13:53.476723+00:00",
-  "count": 36,
+  "fetched_at": "2026-12-18T11:46:26.358081+00:00",
+  "count": 32,
   "articles": [
     {
       "source": "bbc",
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "title": "Palace statement was 'reasonable', Burnham says",
+      "link": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
       "author": "",
-      "published": "Thu, 17 Dec 2026 20:47:12 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 08:37:28 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "What's in the prime minister's plan?",
-      "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
-      "author": "",
-      "published": "Thu, 17 Dec 2026 14:24:29 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "author": "",
-      "published": "Thu, 17 Dec 2026 23:57:19 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 10:44:25 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
       "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
       "author": "",
       "published": "Fri, 18 Dec 2026 02:38:57 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "How MI5 stopped an Iran 'assassination' plot in London",
-      "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 18:28:09 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 10:55:10 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 00:32:48 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 10:22:03 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
@@ -71,67 +61,57 @@
       "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
       "author": "",
       "published": "Fri, 18 Dec 2026 00:01:55 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Medical experts submit new report to challenge Letby appeal evidence",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
+      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
+      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 15:52:53 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 10:28:56 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 00:34:48 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 07:48:21 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "With one week to go will it be a white Christmas?",
-      "link": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&at_campaign=rss",
+      "title": "How one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Christmas Day forecast is not yet set in stone, but does it look like snow will be likely or not? BBC Weather Presenter Matt Taylor offers his expertise.",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 00:37:14 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 00:32:48 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Medics viewed tiger attack victim's body without permission, inquest told",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
+      "title": "Drivers risking lives for online views at illegal street races and car meets, police warn",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
+      "summary": "Car meets where people take huge risks can have lethal consequences. The police say they must be stopped.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 20:27:27 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 06:04:01 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-      "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
-      "author": "",
-      "published": "Thu, 17 Dec 2026 19:25:59 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Have yourself a whimsical Christmas with these cheap and cheerful decor tips",
+      "title": "This year's whimsical Christmas trend is easy to create at home - here's how",
       "link": "https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 00:40:00 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 11:35:17 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
@@ -141,127 +121,107 @@
       "summary": "How much attention did you pay to what happened in the world over the past seven days?",
       "author": "",
       "published": "Thu, 17 Dec 2026 18:27:05 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
-      "link": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 17:48:25 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 00:34:48 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "title": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
       "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
       "author": "",
       "published": "Fri, 18 Dec 2026 00:42:47 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "The Papers: 'End of the peer show' and 'The King Lords it over PM'",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo?at_medium=RSS&at_campaign=rss",
+      "title": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Most of Friday's papers focus on the King's response to the government's proposal to replace the House of Lords.",
+      "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 00:59:19 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 05:58:59 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 12:02:26 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 06:03:26 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "title": "Jade's Law to strip killers' parental rights from behind bars",
+      "link": "https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "summary": "Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 10:07:16 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 11:00:29 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Flu warning ahead of Christmas parties",
-      "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+      "title": "US politicians pressure PM on details of a potential united Ireland vote",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+      "summary": "Congress members say the question of a border poll is \"here to stay\" - but the UK rejects the calls.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 13:38:04 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 11:25:09 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "title": "Chloe Mitchell's killer was among NI's most dangerous sex offenders",
+      "link": "https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "summary": "Brandon Rainey, who was found guilty of murder on Thursday, had a history of violent sexual offending.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 02:31:19 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 10:59:25 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 16:38:34 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 07:06:04 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man convicted of Chloe Mitchell murder and hiding remains in wheelie bins",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770xkxz9o?at_medium=RSS&at_campaign=rss",
+      "title": "Kanye West settles lawsuit over house music sample on Donda 2",
+      "link": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Brandon Rainey, of James Street in Ballymena, denied the murder of the 21-year-old in 2023.",
+      "summary": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 17:42:33 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 11:17:04 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 15:54:00 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Keith Richards' urged Tony Blair to 'stick to your guns' over Iraq invasion",
-      "link": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Newly-released papers also show ex-Welsh MP Ann Clwyd playing a key role helping make the case for war.",
-      "author": "",
-      "published": "Thu, 17 Dec 2026 16:05:04 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "author": "",
-      "published": "Thu, 17 Dec 2026 23:22:33 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 03:13:59 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
@@ -271,7 +231,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
@@ -281,17 +241,17 @@
       "summary": "England's flood future: the communities adapting to increasingly extreme weather.",
       "author": "",
       "published": "Mon, 14 Dec 2026 23:10:33 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
       "title": "A fairy-tale comedy about a troll, a ghost and a witch",
       "link": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
       "full_text": "",
-      "summary": "A fairy-tale comedy about triumphing over the worst baddies around.",
+      "summary": "They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right",
       "author": "",
       "published": "Fri, 25 Dec 2026 15:36:00 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
@@ -301,67 +261,67 @@
       "summary": "A celebration of the songs of Chris Rea with a deep dive into the archives.",
       "author": "",
       "published": "Sat, 12 Dec 2026 21:24:59 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "How debutant Tribe seized the day in the Bullring",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+      "title": "Man Utd boss Pochettino happy with Rashford talks",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 19:32:40 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 11:37:55 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 22:30:26 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 10:23:24 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Third seed Price knocked out of World Championship",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 23:16:12 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 09:15:33 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Vrancken's Hearts keep believing to secure landmark win",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
       "author": "",
-      "published": "Thu, 17 Dec 2026 23:14:55 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 08:02:40 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+      "title": "Rapper's locker room visit regrettable -  Sharks",
+      "link": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "summary": "The San Jose Sharks say it is \"regrettable\" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.",
       "author": "",
-      "published": "Thu, 17 Dec 2026 16:29:22 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 10:53:31 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     },
     {
       "source": "bbc",
-      "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-      "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
+      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
       "author": "",
-      "published": "Thu, 17 Dec 2026 19:25:59 GMT",
-      "fetched_at": "2026-12-18T03:13:44.636710+00:00"
+      "published": "Fri, 18 Dec 2026 08:13:49 GMT",
+      "fetched_at": "2026-12-18T11:46:11.352736+00:00"
     }
   ]
 }
