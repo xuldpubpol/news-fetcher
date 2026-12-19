@@ -1,7 +1,7 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-19T03:07:12.313852+00:00",
-  "count": 33,
+  "fetched_at": "2026-12-19T11:14:07.585675+00:00",
+  "count": 30,
   "articles": [
     {
       "source": "bbc",
@@ -10,8 +10,18 @@
       "full_text": "",
       "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
       "author": "",
-      "published": "Sat, 19 Dec 2026 03:02:12 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 10:25:40 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+      "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+      "author": "",
+      "published": "Sat, 19 Dec 2026 10:21:20 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -21,17 +31,7 @@
       "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "author": "",
       "published": "Fri, 18 Dec 2026 23:54:54 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "author": "",
-      "published": "Sat, 19 Dec 2026 00:16:22 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -41,107 +41,47 @@
       "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
       "author": "",
       "published": "Sat, 19 Dec 2026 00:27:37 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-      "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 20:19:17 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 03:33:24 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-      "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 16:36:56 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 21:12:38 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Government publishes data on foreign national convictions after legal challenge",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 19:55:04 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 22:46:45 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 21:45:15 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "author": "",
-      "published": "Sat, 19 Dec 2026 00:33:50 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 08:04:25 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
       "title": "The best albums and songs of 2026",
       "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.",
+      "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
       "author": "",
       "published": "Sat, 19 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
+      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+      "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The government's House of Lords plan and the Royals feature prominently in Saturday's papers.",
+      "summary": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
       "author": "",
-      "published": "Sat, 19 Dec 2026 01:28:59 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "You love your partner, but who wins the fight over where to spend Christmas?",
-      "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
-      "author": "",
-      "published": "Sat, 19 Dec 2026 01:09:04 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 05:57:02 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -151,107 +91,137 @@
       "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "author": "",
       "published": "Fri, 18 Dec 2026 23:01:59 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+      "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
+      "author": "",
+      "published": "Sat, 19 Dec 2026 01:09:04 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust",
       "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
       "author": "",
       "published": "Sat, 19 Dec 2026 01:58:10 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "This year's whimsical Christmas trend is easy to create at home - here's how",
-      "link": "https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss",
+      "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
+      "link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.",
+      "summary": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 11:35:17 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 09:38:37 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "How one AI tool is supercharging hacking",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "summary": "The government's House of Lords plan and the Royals feature prominently in Saturday's papers.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 16:25:48 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 05:20:25 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-      "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
+      "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
+      "summary": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 12:28:24 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 10:17:07 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "'Check on your mates' - the parents calling for change after their son died on a night out",
-      "link": "https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss",
+      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+      "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The parents of James Corlett, who died on a night out, are calling for young men to look out for each other.",
+      "summary": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
       "author": "",
-      "published": "Sat, 19 Dec 2026 01:46:42 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Fri, 18 Dec 2026 16:36:56 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "title": "Church gave 'cult' priest licence to abuse, says victim",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "summary": "Women who were part of the Nine O'Clock Service \"cult\" say Chris Brain could have been stopped sooner.",
       "author": "",
-      "published": "Sat, 19 Dec 2026 01:13:58 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 08:24:04 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "'Cult' priest who abused congregation members jailed",
-      "link": "https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&at_campaign=rss",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 13:55:05 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 00:16:22 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "title": "US says thousands of Somali refugees could be deported",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 14:21:37 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "Fresh talks on future of Chagos Islands set for new year",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+      "title": "The 116-year-old Christmas tree that is still used every year",
+      "link": "https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+      "summary": "The Titanic was still being built when the tree was bought in 1910, and is still in the same family.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 19:50:41 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Fri, 18 Dec 2026 12:55:39 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "Afghan men jailed for train sex attack on girl, 14",
-      "link": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss",
+      "title": "Busker's joy as friend tops charts with Babydoll",
+      "link": "https://www.bbc.co.uk/news/articles/cmj4rjl7yxlro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.",
+      "summary": "Jason Allan speaks about the success of his friend and former busking partner Jamie Miller.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 18:04:32 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Mon, 14 Dec 2026 13:09:18 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Missing cat found at hotel 40 miles from home",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y11l33d32o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.",
+      "author": "",
+      "published": "Thu, 17 Dec 2026 13:32:23 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Boy's 'normal Christmas' after life-saving op",
+      "link": "https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Ollie Roberts, from Gobowen, is back at home with his family after life-saving surgery to repair a heart defect.",
+      "author": "",
+      "published": "Mon, 14 Dec 2026 06:04:12 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -261,7 +231,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -271,7 +241,7 @@
       "summary": "The story of the unlikely friendship of four characters who go on a journey together.",
       "author": "",
       "published": "Sun, 24 Dec 2023 17:00:00 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -281,17 +251,27 @@
       "summary": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
       "author": "",
       "published": "Fri, 11 Dec 2026 23:18:20 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
-      "title": "A day later, England show glimpses of new era",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+      "title": "New Zealand lead despite another Head century",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+      "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
       "author": "",
-      "published": "Fri, 18 Dec 2026 19:41:25 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "published": "Sat, 19 Dec 2026 10:21:17 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "author": "",
+      "published": "Sat, 19 Dec 2026 10:38:08 GMT",
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -301,17 +281,7 @@
       "summary": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
       "author": "",
       "published": "Fri, 18 Dec 2026 23:07:20 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 17:19:03 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -321,7 +291,7 @@
       "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
       "author": "",
       "published": "Fri, 18 Dec 2026 20:14:31 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     },
     {
       "source": "bbc",
@@ -331,7 +301,7 @@
       "summary": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
       "author": "",
       "published": "Fri, 18 Dec 2026 21:14:45 GMT",
-      "fetched_at": "2026-12-19T03:07:02.836980+00:00"
+      "fetched_at": "2026-12-19T11:14:01.725923+00:00"
     }
   ]
 }
