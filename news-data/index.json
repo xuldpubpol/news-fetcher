@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T20:42:56.649343+00:00",
+  "fetched_at": "2026-12-20T02:51:43.619407+00:00",
   "sources": {
     "foreign-affairs": {
       "name": "Foreign Affairs",
@@ -7,7 +7,7 @@
     },
     "bbc": {
       "name": "BBC News",
-      "count": 27
+      "count": 32
     },
     "the-diplomat": {
       "name": "The Diplomat",
