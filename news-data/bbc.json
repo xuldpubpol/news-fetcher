@@ -1,8 +1,18 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-20T11:23:43.238473+00:00",
-  "count": 30,
+  "fetched_at": "2026-12-20T16:31:32.527094+00:00",
+  "count": 26,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 15:59:49 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+    },
     {
       "source": "bbc",
       "title": "Briefings against King over Lords plan must stop, says No 10",
@@ -10,68 +20,48 @@
       "full_text": "",
       "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
       "author": "",
-      "published": "Sat, 19 Dec 2026 23:21:26 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "published": "Sun, 20 Dec 2026 16:20:24 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 11:14:22 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
       "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
       "author": "",
-      "published": "Sun, 20 Dec 2026 04:15:07 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "published": "Sun, 20 Dec 2026 15:29:13 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "title": "William drags Christmas tree as family laugh in festive photos",
+      "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "summary": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
       "author": "",
-      "published": "Sun, 20 Dec 2026 02:00:53 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "published": "Sun, 20 Dec 2026 13:33:23 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
-      "title": "King's Christmas message to come from Highgrove for first time",
-      "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "author": "",
-      "published": "Sat, 19 Dec 2026 22:02:29 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "published": "Sun, 20 Dec 2026 15:50:30 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
-      "title": "Strictly Come Dancing crowns its latest winner",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
       "author": "",
-      "published": "Sat, 19 Dec 2026 21:49:01 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The remarkable science of birdsong - and how it helped me through a painful year",
-      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 00:17:49 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "published": "Sun, 20 Dec 2026 13:11:23 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -81,7 +71,17 @@
       "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
       "author": "",
       "published": "Sun, 20 Dec 2026 00:49:44 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 00:17:49 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -91,7 +91,7 @@
       "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
       "author": "",
       "published": "Sat, 19 Dec 2026 23:05:29 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -101,7 +101,7 @@
       "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
       "author": "",
       "published": "Sun, 20 Dec 2026 00:40:33 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -111,7 +111,7 @@
       "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
       "author": "",
       "published": "Sun, 20 Dec 2026 00:51:47 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -121,7 +121,47 @@
       "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
       "author": "",
       "published": "Sun, 20 Dec 2026 07:27:37 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Snow is on the way - but will it last until Christmas?",
+      "link": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 13:34:53 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Seven arrested after teenager injured in suspected shooting",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 12:31:31 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Root leads England to statement win in South Africa",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 14:42:37 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 11:14:22 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -130,28 +170,8 @@
       "full_text": "",
       "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
       "author": "",
-      "published": "Sun, 20 Dec 2026 10:57:22 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 05:26:43 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "author": "",
-      "published": "Sat, 19 Dec 2026 20:38:17 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "published": "Sun, 20 Dec 2026 11:32:25 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -161,27 +181,7 @@
       "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
       "author": "",
       "published": "Sun, 20 Dec 2026 09:37:08 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "author": "",
-      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "When is the 2026 winter solstice, and what does it mean?",
-      "link": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "This year the winter solstice occurs on 21 December - but what does it mean?",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 03:20:28 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -191,17 +191,7 @@
       "summary": "A former engineer becomes the oldest person to do 25 consecutive press-ups.",
       "author": "",
       "published": "Tue, 15 Dec 2026 06:57:18 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Donkey twins born on farm in 'one in 10,000' Christmas miracle",
-      "link": "https://www.bbc.co.uk/news/articles/cm36gl35kk98o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Farmer Neil had no idea that Annabelle was pregnant until he saw \"two sets of eyes shining back\" at him.",
-      "author": "",
-      "published": "Tue, 15 Dec 2026 06:11:27 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -211,7 +201,17 @@
       "summary": "Two windows designed for Thread Street United Free Church in Paisley by Alf Webster have been given to Scotland's first museum dedicated to stained-glass.",
       "author": "",
       "published": "Fri, 18 Dec 2026 05:59:45 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
+      "link": "https://www.bbc.co.uk/news/articles/c50md74w09eno?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "It is the first time two sightings have been reported there within a week, a wildlife charity says.",
+      "author": "",
+      "published": "Mon, 14 Dec 2026 20:21:18 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -221,7 +221,7 @@
       "summary": "Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.",
       "author": "",
       "published": "Thu, 17 Dec 2026 05:58:51 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -231,7 +231,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -241,7 +241,7 @@
       "summary": "The story of the unlikely friendship of four characters who go on a journey together.",
       "author": "",
       "published": "Sun, 24 Dec 2023 17:00:00 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
@@ -251,57 +251,17 @@
       "summary": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
       "author": "",
       "published": "Fri, 11 Dec 2026 23:18:20 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     },
     {
       "source": "bbc",
-      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+      "title": "England begin Fleming era with statement win in South Africa",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
       "author": "",
-      "published": "Sun, 20 Dec 2026 06:37:35 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "New Zealand declare to set up thrilling finish v Australia",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 09:05:24 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
-      "author": "",
-      "published": "Sat, 19 Dec 2026 22:30:48 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
-      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 09:03:42 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 07:45:20 GMT",
-      "fetched_at": "2026-12-20T11:23:41.257994+00:00"
+      "published": "Sun, 20 Dec 2026 14:42:37 GMT",
+      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
     }
   ]
 }
