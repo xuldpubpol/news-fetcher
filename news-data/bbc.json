@@ -1,7 +1,7 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-20T16:31:32.527094+00:00",
-  "count": 26,
+  "fetched_at": "2026-12-20T20:55:18.361249+00:00",
+  "count": 28,
   "articles": [
     {
       "source": "bbc",
@@ -10,8 +10,18 @@
       "full_text": "",
       "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "author": "",
-      "published": "Sun, 20 Dec 2026 15:59:49 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "published": "Sun, 20 Dec 2026 17:57:08 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 16:23:27 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -20,18 +30,8 @@
       "full_text": "",
       "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
       "author": "",
-      "published": "Sun, 20 Dec 2026 16:20:24 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 15:29:13 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "published": "Sun, 20 Dec 2026 19:08:49 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -41,7 +41,7 @@
       "summary": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
       "author": "",
       "published": "Sun, 20 Dec 2026 13:33:23 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -51,77 +51,7 @@
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "author": "",
       "published": "Sun, 20 Dec 2026 15:50:30 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 13:11:23 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 00:49:44 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Discovering birdsong's secret language during my painful year",
-      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 00:17:49 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "His stunning exam results sparked suspicions of cheating, then he was found dead",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "author": "",
-      "published": "Sat, 19 Dec 2026 23:05:29 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 00:40:33 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
-      "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 00:51:47 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Doctors could have saved my husband's life - but they let him die",
-      "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
-      "author": "",
-      "published": "Sun, 20 Dec 2026 07:27:37 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -131,17 +61,37 @@
       "summary": "Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself",
       "author": "",
       "published": "Sun, 20 Dec 2026 13:34:53 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
-      "title": "Seven arrested after teenager injured in suspected shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
+      "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "author": "",
-      "published": "Sun, 20 Dec 2026 12:31:31 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "published": "Sun, 20 Dec 2026 15:29:13 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 13:11:23 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Safety warning issued two years before Glasgow carnival ride accident",
+      "link": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 15:38:02 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -151,17 +101,67 @@
       "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
       "author": "",
       "published": "Sun, 20 Dec 2026 14:42:37 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
       "author": "",
-      "published": "Sun, 20 Dec 2026 11:14:22 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "published": "Sun, 20 Dec 2026 20:05:13 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 00:49:44 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 00:17:49 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "His stunning exam results sparked suspicions of cheating, then he was found dead",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "author": "",
+      "published": "Sat, 19 Dec 2026 23:05:29 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 00:40:33 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+      "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 00:51:47 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -171,7 +171,27 @@
       "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
       "author": "",
       "published": "Sun, 20 Dec 2026 11:32:25 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Seven arrested after teenager injured in suspected shooting",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 12:31:31 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 11:14:22 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -181,47 +201,17 @@
       "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
       "author": "",
       "published": "Sun, 20 Dec 2026 09:37:08 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
-      "title": "New press-up world record goes to 98-year-old man",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o?at_medium=RSS&at_campaign=rss",
+      "title": "Doctors could have saved my husband's life - but they let him die",
+      "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "A former engineer becomes the oldest person to do 25 consecutive press-ups.",
+      "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
       "author": "",
-      "published": "Tue, 15 Dec 2026 06:57:18 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'Exceptional' stained-glass windows found in storage to go on display",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ww3l07jwo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Two windows designed for Thread Street United Free Church in Paisley by Alf Webster have been given to Scotland's first museum dedicated to stained-glass.",
-      "author": "",
-      "published": "Fri, 18 Dec 2026 05:59:45 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
-      "link": "https://www.bbc.co.uk/news/articles/c50md74w09eno?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "It is the first time two sightings have been reported there within a week, a wildlife charity says.",
-      "author": "",
-      "published": "Mon, 14 Dec 2026 20:21:18 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Friends win Christmas card competition with design inspired by their heart conditions",
-      "link": "https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.",
-      "author": "",
-      "published": "Thu, 17 Dec 2026 05:58:51 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "published": "Sun, 20 Dec 2026 07:27:37 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -231,7 +221,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -241,7 +231,7 @@
       "summary": "The story of the unlikely friendship of four characters who go on a journey together.",
       "author": "",
       "published": "Sun, 24 Dec 2023 17:00:00 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
@@ -251,17 +241,47 @@
       "summary": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
       "author": "",
       "published": "Fri, 11 Dec 2026 23:18:20 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     },
     {
       "source": "bbc",
-      "title": "England begin Fleming era with statement win in South Africa",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
       "author": "",
-      "published": "Sun, 20 Dec 2026 14:42:37 GMT",
-      "fetched_at": "2026-12-20T16:31:26.867759+00:00"
+      "published": "Sun, 20 Dec 2026 18:53:52 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Ipswich sack manager O'Neil after just six months",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 20:18:17 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 20:03:21 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "England still 'miles off' despite SA win - Root",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+      "author": "",
+      "published": "Sun, 20 Dec 2026 17:47:56 GMT",
+      "fetched_at": "2026-12-20T20:55:14.915332+00:00"
     }
   ]
 }
