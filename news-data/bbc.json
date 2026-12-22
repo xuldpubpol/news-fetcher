@@ -1,8 +1,18 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-21T23:54:55.678035+00:00",
-  "count": 37,
+  "fetched_at": "2026-12-22T04:52:53.739033+00:00",
+  "count": 40,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 01:35:15 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
     {
       "source": "bbc",
       "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
@@ -11,7 +21,7 @@
       "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
       "author": "",
       "published": "Mon, 21 Dec 2026 19:25:27 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -21,7 +31,17 @@
       "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
       "author": "",
       "published": "Mon, 21 Dec 2026 17:07:34 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 00:08:36 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -31,27 +51,7 @@
       "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
       "author": "",
       "published": "Mon, 21 Dec 2026 21:13:41 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Listen: Andrew heard in background of 'hostile threat' 999 call",
-      "link": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 17:55:02 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 22:52:24 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -61,7 +61,7 @@
       "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
       "author": "",
       "published": "Mon, 21 Dec 2026 17:59:27 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -71,17 +71,17 @@
       "summary": "The University Council says furthers concerns have been raised regarding Lord Chris Smith.",
       "author": "",
       "published": "Mon, 21 Dec 2026 18:53:31 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
       "author": "",
-      "published": "Mon, 21 Dec 2026 22:44:35 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Tue, 22 Dec 2026 01:42:32 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -91,7 +91,17 @@
       "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
       "author": "",
       "published": "Mon, 21 Dec 2026 22:13:31 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 22:44:35 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -101,7 +111,7 @@
       "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
       "author": "",
       "published": "Mon, 21 Dec 2026 21:09:37 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -111,17 +121,27 @@
       "summary": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides.",
       "author": "",
       "published": "Mon, 21 Dec 2026 17:15:26 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
       "author": "",
-      "published": "Mon, 21 Dec 2026 16:47:35 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Tue, 22 Dec 2026 01:03:42 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 00:41:08 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -131,77 +151,67 @@
       "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
       "author": "",
       "published": "Mon, 21 Dec 2026 18:35:49 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
-      "link": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
+      "title": "Why I'm choosing to spend Christmas alone",
+      "link": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.",
+      "summary": "From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.",
       "author": "",
-      "published": "Mon, 21 Dec 2026 10:11:38 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Tue, 22 Dec 2026 00:50:11 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "Alzheimer's jab trial shows early signs of promise - but experts are cautious",
-      "link": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
+      "title": "The Papers:  'He has broken me' and 'Silence isn't an option'",
+      "link": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
+      "summary": "The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.",
       "author": "",
-      "published": "Mon, 21 Dec 2026 14:44:25 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Tue, 22 Dec 2026 03:04:51 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "Are you using your dehumidifier wrong? Three expert tips to get the most out of them",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
       "author": "",
-      "published": "Mon, 21 Dec 2026 11:45:35 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Mon, 21 Dec 2026 23:02:47 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "Watch: A look back at Frankie Valli's life and biggest hits",
-      "link": "https://www.bbc.co.uk/news/videos/c9144zv6ej3xo?at_medium=RSS&at_campaign=rss",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Four Seasons frontman, who inspired the musical Jersey Boys, has died aged 92.",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
       "author": "",
-      "published": "Mon, 21 Dec 2026 05:41:56 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Tue, 22 Dec 2026 00:01:13 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "Cocaine addiction recovery like 'wakening from the dead'",
-      "link": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&at_campaign=rss",
+      "title": "Rain and wind forecast ahead of mild Christmas Day",
+      "link": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
+      "summary": "The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.",
       "author": "",
-      "published": "Mon, 21 Dec 2026 00:00:06 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Tue, 22 Dec 2026 00:56:38 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "How to spot the peak of the Ursid meteor shower this week",
-      "link": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+      "title": "New York City parents get a free night off just before the holidays",
+      "link": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
+      "summary": "New York City's Parks Department has offered parents four hours of free childcare at Parents' Night Out events.",
       "author": "",
-      "published": "Mon, 21 Dec 2026 15:00:51 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "When are roads busiest and have I missed the last post? Your essential guide to Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
-      "author": "",
-      "published": "Sat, 19 Dec 2026 15:32:24 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Tue, 22 Dec 2026 00:48:32 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -211,17 +221,27 @@
       "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
       "author": "",
       "published": "Mon, 21 Dec 2026 00:43:14 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
-      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
+      "link": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "summary": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.",
       "author": "",
-      "published": "Tue, 15 Dec 2026 15:14:24 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "published": "Mon, 21 Dec 2026 10:11:38 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "When are roads busiest and have I missed the last post? Your essential guide to Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
+      "author": "",
+      "published": "Sat, 19 Dec 2026 15:32:24 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -231,7 +251,47 @@
       "summary": "Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.",
       "author": "",
       "published": "Mon, 21 Dec 2026 00:36:12 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 16:47:35 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 02:55:57 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Listen: Andrew heard in background of 'hostile threat' 999 call",
+      "link": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A 999 call from the Andrew Mountbatten-Windsor's security captures the moment they describe a man threatening him near his home on the Sandringham Estate in Norfolk.",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 17:55:02 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 03:30:59 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -241,17 +301,7 @@
       "summary": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
       "author": "",
       "published": "Mon, 21 Dec 2026 14:02:10 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Tina Daheley named as new BBC Breakfast host",
-      "link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 11:00:09 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -261,7 +311,7 @@
       "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
       "author": "",
       "published": "Mon, 21 Dec 2026 12:58:47 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -271,37 +321,7 @@
       "summary": "Two 16-year-old boys have been arrested on suspicion of causing death by dangerous driving.",
       "author": "",
       "published": "Mon, 21 Dec 2026 16:30:30 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 22:46:57 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 18:58:37 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Banksy artwork covered by wooden box with portable toilet next to it",
-      "link": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 19:33:03 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -311,7 +331,17 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 00:06:14 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -321,7 +351,7 @@
       "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
       "author": "",
       "published": "Mon, 21 Dec 2026 21:09:37 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -331,7 +361,7 @@
       "summary": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
       "author": "",
       "published": "Mon, 21 Dec 2026 23:15:30 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -341,27 +371,7 @@
       "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
       "author": "",
       "published": "Mon, 21 Dec 2026 22:52:40 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 14:14:15 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
-      "author": "",
-      "published": "Mon, 21 Dec 2026 12:00:06 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     },
     {
       "source": "bbc",
@@ -371,7 +381,27 @@
       "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
       "author": "",
       "published": "Mon, 21 Dec 2026 15:59:04 GMT",
-      "fetched_at": "2026-12-21T23:54:44.257901+00:00"
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 23:59:48 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 12:00:06 GMT",
+      "fetched_at": "2026-12-22T04:52:47.730428+00:00"
     }
   ]
 }
