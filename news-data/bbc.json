@@ -1,8 +1,38 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-22T22:38:01.422122+00:00",
-  "count": 38,
+  "fetched_at": "2026-12-23T04:01:25.054941+00:00",
+  "count": 37,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 02:27:39 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 00:36:26 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
     {
       "source": "bbc",
       "title": "Police hunt seventh suspect in Joanne Young case",
@@ -11,7 +41,7 @@
       "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
       "author": "",
       "published": "Tue, 22 Dec 2026 19:01:53 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -21,7 +51,47 @@
       "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
       "author": "",
       "published": "Tue, 22 Dec 2026 20:04:03 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 02:16:02 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Exceptionally mild weather could break Christmas temperature records",
+      "link": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 01:32:25 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Teenager found with fatal stab wounds after crash",
+      "link": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Police were called to reports of a crash and found a 17-year-old with stab wounds.",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 17:14:37 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+      "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 00:10:34 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -31,7 +101,7 @@
       "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
       "author": "",
       "published": "Tue, 22 Dec 2026 21:55:49 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -41,107 +111,67 @@
       "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
       "author": "",
       "published": "Tue, 22 Dec 2026 20:13:34 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
-      "link": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss",
+      "title": "In pictures: Clint Eastwood's life on screen and off",
+      "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.",
+      "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 17:41:51 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Wed, 23 Dec 2026 02:35:21 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "title": "How to enjoy playing family games at Christmas (no arguments necessary)",
+      "link": "https://www.bbc.co.uk/news/articles/c61wr217njx2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "summary": "Psychologists and board game experts share their tips for keeping the peace at Christmas.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 15:02:11 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Wed, 23 Dec 2026 00:44:43 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "title": "The night of football violence outside Villa Park that took three years to unpick",
+      "link": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "summary": "Officers relive the violence outside Villa Park and explain the three-year investigation.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 17:58:06 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Wed, 23 Dec 2026 01:39:26 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "Severe weather threatens busy US holiday travel",
-      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 21:24:46 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Wed, 23 Dec 2026 00:24:28 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
-      "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+      "title": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+      "link": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
+      "summary": "Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 20:27:10 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Wed, 23 Dec 2026 02:59:01 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 21:32:03 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 21:08:21 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-      "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 12:51:13 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-      "link": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 17:18:30 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 21:44:53 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Tue, 22 Dec 2026 23:17:10 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -151,47 +181,17 @@
       "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
       "author": "",
       "published": "Tue, 22 Dec 2026 01:03:42 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 07:28:17 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
-      "link": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "As the government considers benefit reforms, we meet young people trying to overcome barriers to work.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 06:00:13 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Iranians tell of escalating torture and executions",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 06:00:17 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Watch: Winter solstice sunrise celebrations at Stonehenge",
-      "link": "https://www.bbc.co.uk/news/videos/cwvgglpy4klko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 10:03:59 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Tue, 22 Dec 2026 15:02:11 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -201,7 +201,7 @@
       "summary": "The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.",
       "author": "",
       "published": "Tue, 22 Dec 2026 00:56:38 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -211,7 +211,7 @@
       "summary": "From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.",
       "author": "",
       "published": "Tue, 22 Dec 2026 07:14:47 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -221,17 +221,57 @@
       "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
       "author": "",
       "published": "Sat, 19 Dec 2026 15:32:24 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "'I used to dread Christmas' - an athlete's experience of festive challenges",
-      "link": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.",
+      "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 06:31:41 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Tue, 22 Dec 2026 22:37:13 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+      "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 20:27:10 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 21:32:03 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Severe weather threatens busy US holiday travel",
+      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 03:45:09 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+      "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 12:51:13 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -241,67 +281,17 @@
       "summary": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
       "author": "",
       "published": "Tue, 22 Dec 2026 11:33:04 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 22:17:03 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 10:12:07 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Deported foosball champ back in UK for Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/cm2006njw6vjo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 17:59:58 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The boy will be sentenced next year after being found guilty of Lilly Jones' murder.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 06:15:16 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Source of Mers virus cases in China remains unexplained",
-      "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 18:28:47 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "author": "",
-      "published": "Tue, 22 Dec 2026 17:21:29 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Tue, 22 Dec 2026 17:58:06 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -311,7 +301,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -321,7 +311,7 @@
       "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
       "author": "",
       "published": "Tue, 22 Dec 2026 15:33:06 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -330,8 +320,8 @@
       "full_text": "",
       "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
       "author": "",
-      "published": "Tue, 22 Dec 2026 21:55:19 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "published": "Tue, 22 Dec 2026 22:59:36 GMT",
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -341,7 +331,7 @@
       "summary": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
       "author": "",
       "published": "Tue, 22 Dec 2026 17:44:23 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -351,7 +341,7 @@
       "summary": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
       "author": "",
       "published": "Tue, 22 Dec 2026 18:46:10 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -361,7 +351,7 @@
       "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
       "author": "",
       "published": "Tue, 22 Dec 2026 19:46:42 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -371,7 +361,7 @@
       "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
       "author": "",
       "published": "Tue, 22 Dec 2026 20:19:51 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     },
     {
       "source": "bbc",
@@ -381,7 +371,7 @@
       "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
       "author": "",
       "published": "Tue, 22 Dec 2026 19:28:20 GMT",
-      "fetched_at": "2026-12-22T22:38:00.013690+00:00"
+      "fetched_at": "2026-12-23T04:01:23.420373+00:00"
     }
   ]
 }
