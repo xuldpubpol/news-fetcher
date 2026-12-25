@@ -1,17 +1,17 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-24T22:20:24.812341+00:00",
-  "count": 32,
+  "fetched_at": "2026-12-25T03:52:54.093240+00:00",
+  "count": 33,
   "articles": [
     {
       "source": "bbc",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
       "author": "",
-      "published": "Thu, 24 Dec 2026 17:14:35 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "published": "Fri, 25 Dec 2026 03:16:22 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
@@ -21,37 +21,57 @@
       "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
       "author": "",
       "published": "Thu, 24 Dec 2026 20:56:02 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "title": "Royal Family to attend traditional Christmas service at Sandringham",
+      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+      "author": "",
+      "published": "Fri, 25 Dec 2026 01:59:32 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 22:28:24 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "author": "",
+      "published": "Fri, 25 Dec 2026 00:02:53 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Storms bring flight chaos and flood warnings to US",
       "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "author": "",
-      "published": "Thu, 24 Dec 2026 21:22:33 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "published": "Fri, 25 Dec 2026 01:21:15 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
       "author": "",
-      "published": "Thu, 24 Dec 2026 20:54:43 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Who died in 2026? Notable deaths of the year",
-      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 00:09:06 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "published": "Fri, 25 Dec 2026 00:06:55 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
@@ -61,7 +81,117 @@
       "summary": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
       "author": "",
       "published": "Thu, 24 Dec 2026 13:22:02 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Emotional tributes to Glen Hansard at Dublin Christmas Eve busk",
+      "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 21:31:04 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Man arrested over teenager's stab death in Eltham",
+      "link": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 16:28:41 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 22:55:49 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Warning for festive swims as large waves and high tides forecast",
+      "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. \nMany people take to the waters in mass organised swims.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 18:10:35 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+      "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "How much attention did you pay to what happened in the world between January and March 2026?",
+      "author": "",
+      "published": "Fri, 25 Dec 2026 01:25:04 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
+      "author": "",
+      "published": "Fri, 25 Dec 2026 00:27:01 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "author": "",
+      "published": "Fri, 25 Dec 2026 00:22:28 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
+      "link": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.",
+      "author": "",
+      "published": "Fri, 25 Dec 2026 02:05:23 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 21:56:13 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Congo river floods kill dozens in Kinshasa",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 23:14:26 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
+      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 20:54:43 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
@@ -71,97 +201,7 @@
       "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
       "author": "",
       "published": "Thu, 24 Dec 2026 17:33:06 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 12:08:05 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 15:31:12 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 12:52:12 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
-      "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 17:40:07 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 18:08:52 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The snow art Christmas scenes that have taken over part of Glasgow",
-      "link": "https://www.bbc.co.uk/news/articles/c3177gj5471ro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Lisa Good has created snow art for the windows of more than two dozen shops and homes.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 06:04:42 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 10:01:04 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Take on BBC Sport's Christmas crossword",
-      "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 06:27:38 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-      "link": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 06:01:20 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
@@ -171,67 +211,37 @@
       "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
       "author": "",
       "published": "Thu, 24 Dec 2026 02:24:17 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
-      "title": "Drone restrictions introduced at over 150 UK defence sites",
-      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "title": "Flu cases in hospital ease but numbers remain high",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
       "author": "",
-      "published": "Thu, 24 Dec 2026 09:11:03 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "published": "Thu, 24 Dec 2026 12:08:05 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+      "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 17:40:07 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "author": "",
       "published": "Thu, 24 Dec 2026 19:16:27 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Medal thieves are scum of the earth, MP Carns says",
-      "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 12:32:28 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Tube strike on New Year's Eve called off",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The day of industrial action by the TSSA union would have affected services on the Piccadilly line.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 17:53:39 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 15:28:06 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "One in four senior bishop posts vacant at Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 06:00:04 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
@@ -241,7 +251,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
@@ -251,57 +261,37 @@
       "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
       "author": "",
       "published": "Mon, 21 Dec 2026 22:01:00 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
-      "title": "Take on BBC Sport's Christmas crossword",
-      "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
       "author": "",
-      "published": "Thu, 24 Dec 2026 06:27:38 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "published": "Thu, 24 Dec 2026 23:02:45 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+      "summary": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
       "author": "",
-      "published": "Thu, 24 Dec 2026 16:25:39 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "published": "Thu, 24 Dec 2026 22:41:12 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
-      "title": "Barry to remain with England as Ipswich move off",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "title": "Paul knocked out before farcical KSI confrontation",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
       "author": "",
-      "published": "Thu, 24 Dec 2026 12:59:24 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "How England might reshuffle with Tribe 'in isolation' after illness",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 13:26:21 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
-      "author": "",
-      "published": "Thu, 24 Dec 2026 18:59:18 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "published": "Thu, 24 Dec 2026 23:52:31 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
@@ -311,17 +301,37 @@
       "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
       "author": "",
       "published": "Thu, 24 Dec 2026 18:41:07 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     },
     {
       "source": "bbc",
-      "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
+      "title": "Take on BBC Sport's Christmas crossword",
+      "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.",
+      "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
       "author": "",
-      "published": "Thu, 24 Dec 2026 09:29:45 GMT",
-      "fetched_at": "2026-12-24T22:20:18.823362+00:00"
+      "published": "Thu, 24 Dec 2026 06:27:38 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Barry to remain with England as Ipswich move off",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 12:59:24 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "author": "",
+      "published": "Thu, 24 Dec 2026 18:59:18 GMT",
+      "fetched_at": "2026-12-25T03:52:49.167657+00:00"
     }
   ]
 }
