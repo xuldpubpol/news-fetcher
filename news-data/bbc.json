@@ -1,7 +1,7 @@
 {
   "source": "bbc",
-  "fetched_at": "2026-12-29T22:56:30.789850+00:00",
-  "count": 34,
+  "fetched_at": "2026-12-30T04:10:40.628763+00:00",
+  "count": 39,
   "articles": [
     {
       "source": "bbc",
@@ -10,8 +10,18 @@
       "full_text": "",
       "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
       "author": "",
-      "published": "Tue, 29 Dec 2026 20:40:58 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Wed, 30 Dec 2026 01:21:28 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "author": "",
+      "published": "Wed, 30 Dec 2026 01:33:11 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -21,47 +31,37 @@
       "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
       "author": "",
       "published": "Tue, 29 Dec 2026 15:51:58 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
-      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "author": "",
-      "published": "Tue, 29 Dec 2026 16:09:29 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 16:44:33 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Wed, 30 Dec 2026 03:43:45 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
       "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
       "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.",
+      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
       "author": "",
-      "published": "Tue, 29 Dec 2026 22:29:51 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Tue, 29 Dec 2026 23:45:50 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
-      "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
       "author": "",
-      "published": "Tue, 29 Dec 2026 11:27:13 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Wed, 30 Dec 2026 01:03:49 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -71,7 +71,47 @@
       "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
       "author": "",
       "published": "Tue, 29 Dec 2026 22:12:18 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Newly released government files show concerns over George Best's funeral funding",
+      "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "author": "",
+      "published": "Wed, 30 Dec 2026 01:20:21 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 16:09:29 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 16:44:33 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 11:27:13 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -81,37 +121,7 @@
       "summary": "David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.",
       "author": "",
       "published": "Tue, 29 Dec 2026 16:06:35 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 22:06:58 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 16:18:28 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 17:54:00 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -121,7 +131,7 @@
       "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
       "author": "",
       "published": "Tue, 29 Dec 2026 13:34:52 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -131,7 +141,7 @@
       "summary": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.",
       "author": "",
       "published": "Tue, 29 Dec 2026 15:03:20 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -141,7 +151,7 @@
       "summary": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
       "author": "",
       "published": "Tue, 29 Dec 2026 18:35:25 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -151,7 +161,7 @@
       "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
       "author": "",
       "published": "Tue, 29 Dec 2026 15:02:48 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -161,17 +171,47 @@
       "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
       "author": "",
       "published": "Tue, 29 Dec 2026 02:49:28 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
-      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-      "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
-      "full_text": "Between 1 January and 22 December 2026, a total of 25,636 people crossed the English Channel by small boat from France. This was down by 38% on the same period the previous year.\nThese crossings have become the most common way for people to be detected entering the UK illegally since 2020.\nNearly all those who arrive by small boat claim asylum. Under international law, this means they are allowed to stay in the country while their asylum application is considered.\nSmall boat arrivals made up 36% of asylum applications between October 2025 to September 2026.\nBoats that arrived in the UK from 23 December 2025 to 22 December 2026 carried an average of 68 people. This has more than doubled since 2021.\nExperts say overcrowding in boats makes crossings riskier. At least 84 people died while attempting to cross the Channel in 2024, according to the United Nations (UN).\nWhen looking at the scale of small boats crossings, the number of these arrivals is about 5% of the size of total immigration into the UK from July 2025 to June 2026.\nThe government has pledged to “smash the gangs” behind these crossings in order to reduce the numbers.\nPeople from Eritrea accounted for 17% of all arrivals from October 2025 to September 2026.\nIn the latest figures covering January 2025 to December 2025, at least 2,335 people who arrived by small boat were found to be potential victims of human trafficking or other forms of modern slavery, according to the Home Office.\nAnother 4,496 people were detected entering the UK without permission via other methods including hiding in vehicles, travelling on ferries or through airports from October 2025 to September 2026. This was down by 19% on the same period the previous year.\nThere are also individuals who arrive legally, for example via a work or study visa, and then overstay their limit.\nThe total number of people who live in the UK illegally after arriving legally is not known.",
-      "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+      "title": "New video games and industry trends to watch in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
       "author": "",
-      "published": "Tue, 29 Dec 2026 05:48:49 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Wed, 30 Dec 2026 02:56:15 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'She's world class' - Beau Greaves' historic run is just the start for darts world's new star",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 22:21:16 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.",
+      "author": "",
+      "published": "Wed, 30 Dec 2026 02:22:06 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.",
+      "author": "",
+      "published": "Wed, 30 Dec 2026 00:28:54 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -181,7 +221,7 @@
       "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
       "author": "",
       "published": "Tue, 29 Dec 2026 07:32:00 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -191,17 +231,7 @@
       "summary": "Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?",
       "author": "",
       "published": "Tue, 29 Dec 2026 06:43:38 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
-      "link": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 04:56:34 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -211,27 +241,27 @@
       "summary": "Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.",
       "author": "",
       "published": "Tue, 29 Dec 2026 06:18:36 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
       "author": "",
-      "published": "Tue, 29 Dec 2026 01:44:59 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Wed, 30 Dec 2026 02:28:36 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
-      "title": "I travelled six hours a day by bus to watch my husband die",
-      "link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
       "author": "",
-      "published": "Tue, 29 Dec 2026 07:10:25 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Wed, 30 Dec 2026 02:07:07 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -241,7 +271,7 @@
       "summary": "The plans for Chris Rokos' estate are said to be required for staff who \"need to be available 24/7\".",
       "author": "",
       "published": "Tue, 29 Dec 2026 17:03:23 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -251,7 +281,17 @@
       "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
       "author": "",
       "published": "Tue, 29 Dec 2026 13:57:24 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 16:18:28 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -261,47 +301,17 @@
       "summary": "Claire Harvey's family say they are \"heartbroken\" following her death on Christmas Day.",
       "author": "",
       "published": "Tue, 29 Dec 2026 16:19:05 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
-      "title": "Appeal for women sexually assaulted in Canary Wharf",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
       "author": "",
-      "published": "Tue, 29 Dec 2026 12:49:24 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 11:19:52 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Co-op ram-raid gang sentenced for shop attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "More than £50,000 was stolen from different stores between January and March 2025, a court hears.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 15:14:44 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Chinese trail runner stripped of 100km title over missing cable",
-      "link": "https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Chen Lin is disputing the disqualification, arguing that she had passed all mid-race gear checks.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 06:36:14 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Tue, 29 Dec 2026 01:44:59 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -311,7 +321,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -321,7 +331,47 @@
       "summary": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
       "author": "",
       "published": "Wed, 23 Dec 2026 00:52:55 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 20:00:14 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 23:12:26 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 23:23:18 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Cross ends Greaves' dream run as Littler marches on",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+      "author": "",
+      "published": "Tue, 29 Dec 2026 23:45:50 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
@@ -331,17 +381,17 @@
       "summary": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
       "author": "",
       "published": "Tue, 29 Dec 2026 19:13:29 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     },
     {
       "source": "bbc",
-      "title": "Electric Cross ends Greaves' dream run",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+      "title": "Five star Leeds thrash Hull to move into top four",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.",
+      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
       "author": "",
-      "published": "Tue, 29 Dec 2026 22:29:51 GMT",
-      "fetched_at": "2026-12-29T22:56:29.359558+00:00"
+      "published": "Tue, 29 Dec 2026 22:29:08 GMT",
+      "fetched_at": "2026-12-30T04:10:31.760553+00:00"
     }
   ]
 }
