@@ -1,8 +1,18 @@
 {
   "source": "bbc",
-  "fetched_at": "2027-01-01T14:10:53.949954+00:00",
-  "count": 36,
+  "fetched_at": "2027-01-01T23:00:03.514484+00:00",
+  "count": 34,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 19:31:21 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
     {
       "source": "bbc",
       "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -11,7 +21,97 @@
       "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
       "author": "",
       "published": "Fri, 01 Jan 2027 10:43:50 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Inside the Havana shipyard targeted by US strikes",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 20:52:08 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 17:37:50 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Nigel Farage marries long-term partner Laure Ferrari",
+      "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 19:33:30 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 21:47:59 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Teen dies after car carrying seven people crashes",
+      "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 12:26:53 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 22:20:53 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 14:39:55 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -21,107 +121,17 @@
       "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
       "author": "",
       "published": "Fri, 01 Jan 2027 11:47:07 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "author": "",
-      "published": "Thu, 31 Dec 2026 22:01:34 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 10:41:37 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Lifelong smoking ban for under-18s starts in UK",
-      "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 00:03:29 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-      "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 12:16:53 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 13:10:09 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 02:07:11 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 11:03:29 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Two arrested after man dies in Slough triple stabbing",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 06:39:10 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 13:48:33 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Why your hangover might feel especially bad - and food swaps to try today",
-      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 01:43:13 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 15:21:46 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -131,127 +141,87 @@
       "summary": "How much attention did you pay to what happened in the world over the past seven days?",
       "author": "",
       "published": "Thu, 31 Dec 2026 17:03:13 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "Energy bills are soaring - here are four things you can do",
-      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 09:15:44 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Will I get the £100 energy payment and when will I receive it?",
-      "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Here is what you need to know about the payment that millions will receive from January.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 01:36:19 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The rising cost of running - are marathons worth it?",
+      "title": "The rising cost of running a marathon",
       "link": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
       "summary": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
       "author": "",
       "published": "Fri, 01 Jan 2027 08:45:41 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "title": "Truck explosion in New York City injures eight people",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
       "author": "",
-      "published": "Wed, 30 Dec 2026 02:22:06 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 20:38:39 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "All you need to know about cancelling subscriptions as new rules come into force",
-      "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 08:59:50 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 21:48:58 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "Lana Del Rey reveals release date for two new albums",
-      "link": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
+      "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
       "author": "",
-      "published": "Fri, 01 Jan 2027 11:19:42 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 13:48:33 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "Stop young people being 'left behind', archbishop says in new year speech",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+      "title": "Man arrested over attempted rape of girl, 14",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.",
+      "summary": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 12:40:49 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 15:33:11 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "Brazilian footballer dies after suffering head injury in training",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 04:10:27 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 19:08:26 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "The Who to return with first album in nearly eight years in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+      "summary": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 09:40:46 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 06:39:10 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "'Christmas ruined' after woman's car locked in car park",
-      "link": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo?at_medium=RSS&at_campaign=rss",
+      "title": "New Year's Day parade brings colour to London",
+      "link": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.",
+      "summary": "Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 07:26:56 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "'They only want change' - One Cuban's hope for the future of the island",
-      "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 02:05:31 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Lee Rigby killer accused of prison officer attack",
-      "link": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Michael Adebolajo appears in court charged with attacking an officer at HMP Full Sutton, near  York.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 09:57:34 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 15:23:04 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -261,7 +231,7 @@
       "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
       "author": "",
       "published": "Wed, 30 Dec 2026 02:56:15 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -271,7 +241,7 @@
       "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
       "author": "",
       "published": "Tue, 29 Dec 2026 01:44:59 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -281,7 +251,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -291,7 +261,7 @@
       "summary": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
       "author": "",
       "published": "Wed, 30 Dec 2026 06:00:00 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -301,7 +271,7 @@
       "summary": "It’s a showstopper! Spectacular performances and a previously unseen treat from Les Mis",
       "author": "",
       "published": "Fri, 27 Nov 2026 06:00:00 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -311,17 +281,57 @@
       "summary": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
       "author": "",
       "published": "Fri, 11 Dec 2026 23:18:20 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
-      "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+      "title": "My family received death threats - Calvert-Lewin",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+      "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 11:01:11 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "published": "Fri, 01 Jan 2027 22:44:00 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Littler to face Humphries in huge semi-final clash",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 22:49:28 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 22:39:12 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 15:44:39 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 19:08:26 GMT",
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     },
     {
       "source": "bbc",
@@ -331,37 +341,7 @@
       "summary": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
       "author": "",
       "published": "Fri, 01 Jan 2027 12:36:19 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "We discussed following legends - Maresca on Moyes chat",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 12:50:54 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 08:54:41 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "The surprise contenders in Europe's top leagues",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 09:50:10 GMT",
-      "fetched_at": "2027-01-01T14:10:49.816537+00:00"
+      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
     }
   ]
 }
