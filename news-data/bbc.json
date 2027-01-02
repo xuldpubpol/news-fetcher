@@ -1,17 +1,57 @@
 {
   "source": "bbc",
-  "fetched_at": "2027-01-01T23:00:03.514484+00:00",
-  "count": 34,
+  "fetched_at": "2027-01-02T04:04:24.286576+00:00",
+  "count": 36,
   "articles": [
+    {
+      "source": "bbc",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "author": "",
+      "published": "Sat, 02 Jan 2027 03:28:53 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "author": "",
+      "published": "Sat, 02 Jan 2027 03:30:48 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 23:42:46 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+      "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.",
+      "author": "",
+      "published": "Sat, 02 Jan 2027 00:42:46 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
     {
       "source": "bbc",
       "title": "Storm Eric brings snow and ice for parts of the UK",
       "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 19:31:21 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Sat, 02 Jan 2027 03:28:08 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -21,7 +61,7 @@
       "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
       "author": "",
       "published": "Fri, 01 Jan 2027 10:43:50 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -31,27 +71,7 @@
       "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "author": "",
       "published": "Fri, 01 Jan 2027 17:12:38 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 18:18:02 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 20:52:08 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -61,7 +81,7 @@
       "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "author": "",
       "published": "Fri, 01 Jan 2027 17:37:50 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -71,7 +91,7 @@
       "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
       "author": "",
       "published": "Fri, 01 Jan 2027 19:33:30 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -81,17 +101,7 @@
       "summary": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
       "author": "",
       "published": "Fri, 01 Jan 2027 21:47:59 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Teen dies after car carrying seven people crashes",
-      "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 12:26:53 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -101,27 +111,57 @@
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "author": "",
       "published": "Fri, 01 Jan 2027 22:20:53 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
-      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-      "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "title": "How Pepsi lost its fizz in the soda wars",
+      "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 14:39:55 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Sat, 02 Jan 2027 01:07:52 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "title": "I kept my new year's resolution all year - here's how I did it",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "summary": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 11:47:07 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Sat, 02 Jan 2027 01:12:28 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "author": "",
+      "published": "Sat, 02 Jan 2027 01:47:25 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "link": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "author": "",
+      "published": "Sat, 02 Jan 2027 01:17:07 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+      "link": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 23:21:41 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -131,37 +171,37 @@
       "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "author": "",
       "published": "Fri, 01 Jan 2027 15:21:46 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
-      "title": "Weekly quiz: Which famous location does this puppy call his new home?",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
       "author": "",
-      "published": "Thu, 31 Dec 2026 17:03:13 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Fri, 01 Jan 2027 14:39:55 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
-      "title": "The rising cost of running a marathon",
-      "link": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
+      "title": "Littler to face Humphries in huge semi-final clash",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
+      "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 08:45:41 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Sat, 02 Jan 2027 00:03:42 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
-      "title": "Truck explosion in New York City injures eight people",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 20:38:39 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Sat, 02 Jan 2027 02:33:52 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -171,7 +211,17 @@
       "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
       "author": "",
       "published": "Fri, 01 Jan 2027 21:48:58 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Truck explosion in New York City injures eight people",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 20:38:39 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -181,7 +231,7 @@
       "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
       "author": "",
       "published": "Fri, 01 Jan 2027 13:48:33 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -191,7 +241,7 @@
       "summary": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
       "author": "",
       "published": "Fri, 01 Jan 2027 15:33:11 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -201,47 +251,7 @@
       "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
       "author": "",
       "published": "Fri, 01 Jan 2027 19:08:26 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "Two arrested after man dies in Slough triple stabbing",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 06:39:10 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "New Year's Day parade brings colour to London",
-      "link": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.",
-      "author": "",
-      "published": "Fri, 01 Jan 2027 15:23:04 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "New video games and industry trends to watch in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
-      "author": "",
-      "published": "Wed, 30 Dec 2026 02:56:15 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
-    },
-    {
-      "source": "bbc",
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "full_text": "",
-      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-      "author": "",
-      "published": "Tue, 29 Dec 2026 01:44:59 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -251,7 +261,7 @@
       "summary": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
       "author": "",
       "published": "Wed, 30 Apr 2025 14:04:28 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -261,7 +271,7 @@
       "summary": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
       "author": "",
       "published": "Wed, 30 Dec 2026 06:00:00 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -271,7 +281,7 @@
       "summary": "It’s a showstopper! Spectacular performances and a previously unseen treat from Les Mis",
       "author": "",
       "published": "Fri, 27 Nov 2026 06:00:00 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -281,7 +291,17 @@
       "summary": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
       "author": "",
       "published": "Fri, 11 Dec 2026 23:18:20 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
+    },
+    {
+      "source": "bbc",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "full_text": "",
+      "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "author": "",
+      "published": "Fri, 01 Jan 2027 23:51:39 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -290,8 +310,8 @@
       "full_text": "",
       "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 22:44:00 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Fri, 01 Jan 2027 23:00:55 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -300,8 +320,8 @@
       "full_text": "",
       "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 22:49:28 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Sat, 02 Jan 2027 00:03:42 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -311,17 +331,17 @@
       "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
       "author": "",
       "published": "Fri, 01 Jan 2027 22:39:12 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
-      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
       "full_text": "",
-      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
       "author": "",
-      "published": "Fri, 01 Jan 2027 15:44:39 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "published": "Fri, 01 Jan 2027 23:17:56 GMT",
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -331,7 +351,7 @@
       "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
       "author": "",
       "published": "Fri, 01 Jan 2027 19:08:26 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     },
     {
       "source": "bbc",
@@ -341,7 +361,7 @@
       "summary": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
       "author": "",
       "published": "Fri, 01 Jan 2027 12:36:19 GMT",
-      "fetched_at": "2027-01-01T22:59:50.605524+00:00"
+      "fetched_at": "2027-01-02T04:04:21.721169+00:00"
     }
   ]
 }
